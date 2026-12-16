@@ -1,65 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="google-site-verification" content="g9Wm09oArip0L0kcpdxdlOXMjnWOHNII-H-66Lp4HK4" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio Website — Avnish Yadav</title>
-    <meta name="description" content="A fully responsive personal portfolio website built by Avnish Yadav using HTML, CSS, JavaScript, and Firebase Hosting." />
-    <meta name="author" content="Avnish Yadav" />
-    <meta name="robots" content="index, follow" />
+    <meta name="description"
+        content="Architecture and engineering notes for Avnish Yadav's static HTML/CSS/Vanilla JS portfolio website deployed on Firebase Hosting with AI-assisted iteration." />
     <link rel="canonical" href="https://avnish-portfolio-c14e6.web.app/projects/portfolio.html" />
-    <link rel="icon" href="../images/favicon.ico" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="Portfolio Website — Avnish Yadav" />
-    <meta property="og:description" content="A fully responsive personal portfolio website built by Avnish Yadav using HTML, CSS, JavaScript, and Firebase Hosting." />
+    <meta property="og:description"
+        content="Zero-build static portfolio site engineered with accessible dual themes, reduced-motion support, and AI-assisted iteration." />
     <meta property="og:url" content="https://avnish-portfolio-c14e6.web.app/projects/portfolio.html" />
-    <meta property="og:image" content="https://avnish-portfolio-c14e6.web.app/images/avnish-transparent.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Portfolio Website — Avnish Yadav" />
-    <meta name="twitter:description" content="A fully responsive personal portfolio website built by Avnish Yadav using HTML, CSS, JavaScript, and Firebase Hosting." />
-    <meta name="twitter:image" content="https://avnish-portfolio-c14e6.web.app/images/avnish-transparent.png" />
+    <meta property="og:image" content="https://avnish-portfolio-c14e6.web.app/images/og-image.png" />
+    <script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.remove('dark'); } catch (_) { }</script>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script defer src="../js/app.js"></script>
 </head>
-<body class="dark">
-    <div class="starfield"></div>
 
-    <nav>
+<body class="dark">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="starfield" aria-hidden="true"></div>
+
+    <nav aria-label="Primary navigation">
         <div class="container nav-inner">
-            <a href="../index.html" class="brand">AY</a>
-            <ul>
+            <a href="../index.html" class="brand" aria-label="Avnish Yadav homepage">AY</a>
+            <ul id="primary-nav">
                 <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#case-study">Case Study</a></li>
                 <li><a href="../index.html#skills">Skills</a></li>
                 <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
                 <li><a href="../index.html#contact">Contact</a></li>
             </ul>
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode"
+                    aria-pressed="true" title="Switch to light mode">☀️</button>
+                <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="primary-nav">☰</button>
+            </div>
         </div>
     </nav>
 
     <header class="project-detail-hero">
         <div class="container">
-            <span class="emoji">🌐</span>
-            <h1>Modern Portfolio Website — Avnish Yadav</h1>
-            <p>A fully responsive personal portfolio designed and built from scratch using HTML, CSS, JavaScript, and Firebase Hosting.</p>
+            <span class="emoji" aria-hidden="true">🌐</span>
+            <h1>Portfolio Website (AI-Assisted)</h1>
+            <p>A fast, framework-free static portfolio engineered around clear information hierarchy, WCAG-aware
+                theming, and AI-assisted development workflows.</p>
             <div class="hero-links">
-                <a href="https://avnish-portfolio-c14e6.web.app/" target="_blank" class="btn-primary">Demo</a>
-                <a href="https://github.com/avnishy84" target="_blank" class="btn-outline">GitHub</a>
+                <a href="https://avnish-portfolio-c14e6.web.app/" target="_blank" rel="noopener noreferrer"
+                    class="btn-primary">Live Demo</a>
+                <a href="https://github.com/avnishy84/portfolio-website" target="_blank" rel="noopener noreferrer"
+                    class="btn-outline"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
             </div>
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <div class="detail-section">
             <div class="container">
                 <a href="../index.html#projects" class="back-link">← Back to Projects</a>
                 <h2>Overview</h2>
-                <p>This portfolio website is a hands-on demonstration of modern front-end development. The entire site was designed, built, and deployed from scratch — covering everything from custom CSS animations and a dark-mode theming system to Firebase Hosting and Analytics integration. Every detail was crafted manually, from the starfield background to the responsive layout and smooth scroll behavior.</p>
+                <p>This portfolio website was intentionally engineered as a zero-build static site — HTML5, CSS custom
+                    properties, and Vanilla JavaScript deployed on Firebase Hosting. Rather than pulling in a heavy SPA
+                    bundler, I chose a lightweight static architecture focused on fast first paint, clear case-study
+                    storytelling, accessibility, and full control over every visual and semantic detail, using AI coding
+                    tools as an implementation accelerator.</p>
                 <div class="highlight-box">
-                    <p>"Building this site was an exercise in keeping things lean — no frameworks, no build tools, just clean HTML, CSS, and JavaScript that loads instantly and works everywhere."</p>
+                    <p>"AI tools work best when paired with deliberate engineering constraints — clear structure,
+                        accessible contrast, and zero unnecessary runtime complexity."</p>
                 </div>
             </div>
         </div>
@@ -106,24 +124,30 @@
                     <span class="tech-tag">Google Fonts</span>
                     <span class="tech-tag">Font Awesome</span>
                 </div>
-                <p style="margin-top: 1.25rem;">Deliberately kept framework-free. No React, no build step, no bundler. The site loads instantly because there's nothing to compile or hydrate — just HTML, CSS, and a single JS file.</p>
+                <p style="margin-top: 1.25rem;">Deliberately kept framework-free. No React, no build step, no bundler.
+                    The site loads instantly because there's nothing to compile or hydrate — just HTML, CSS, and a
+                    single JS file.</p>
             </div>
         </div>
 
         <div class="detail-section">
             <div class="container">
-                <h2>Development Process</h2>
-                <p>The site was built entirely from scratch without any frameworks or build tools. Here's what went into it:</p>
+                <h2>Engineering &amp; AI-Assisted Workflow</h2>
+                <p>I drove the architecture, visual system, accessibility standards, and content decisions while pairing
+                    with AI coding assistants to speed up implementation:</p>
                 <ul>
-                    <li>Designed the visual language from scratch — dark space theme, gradient palette, and typography hierarchy</li>
-                    <li>Implemented all CSS animations manually, including the starfield, mouse-trail particles, and fade-in transitions</li>
-                    <li>Wrote all JavaScript features from the ground up — typing effect, scroll spy, Intersection Observer, mobile menu, and more</li>
-                    <li>Structured the project for maintainability — single stylesheet, single JS file, reusable component patterns</li>
-                    <li>Set up Firebase Hosting with CDN and SSL, and integrated Firebase Analytics for visitor tracking</li>
-                    <li>Built the project detail page system with consistent layout and navigation across all pages</li>
+                    <li>Defined the zero-build static architecture, CSS token theming (light and dark), and responsive
+                        layout grid</li>
+                    <li>Enforced accessibility fundamentals: WCAG AA contrast, keyboard navigation, skip links, and
+                        <code>prefers-reduced-motion</code> support</li>
+                    <li>Maintained a steering context file so AI sessions stay aligned with repo conventions and design
+                        tokens</li>
+                    <li>Used AI-assisted iteration to scaffold detail pages, refactor shared JavaScript, and audit edge
+                        cases</li>
                 </ul>
                 <div class="highlight-box">
-                    <p>"Keeping the stack minimal — no React, no bundler, no dependencies — means the site loads instantly and is trivial to maintain. Sometimes the right tool is just the platform itself."</p>
+                    <p>"Agentic AI tools don't replace engineering judgment — they amplify how quickly you can test
+                        ideas, refine details, and ship maintainable code."</p>
                 </div>
             </div>
         </div>
@@ -131,7 +155,9 @@
         <div class="detail-section">
             <div class="container">
                 <h2>CSS Architecture</h2>
-                <p>The stylesheet uses CSS custom properties for a complete theming system. All colors, shadows, and surfaces switch between light and dark mode by toggling a single <code>.dark</code> class on the body.</p>
+                <p>The stylesheet uses CSS custom properties for a complete theming system. All colors, shadows, and
+                    surfaces switch between light and dark mode by toggling a single <code>.dark</code> class on the
+                    body.</p>
                 <ul>
                     <li>Primary gradient: indigo → plum (<code>#667eea → #764ba2</code>)</li>
                     <li>Dark accent: lavender (<code>#E0BBE4</code>) and plum (<code>#957DAD</code>)</li>
@@ -146,47 +172,18 @@
     <footer>
         <div class="container">
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/avnishy84/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/avnishy84" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.instagram.com/avnish__yadav/" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="mailto:avnishy84@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
-                <a href="https://wa.me/917007355540" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                <a href="tel:+917007355540" target="_blank" aria-label="Call +91-7007355540"><i class="fas fa-phone"></i></a>
+                <a href="https://www.linkedin.com/in/avnishy84/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/avnishy84" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/avnish__yadav/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="../index.html#contact" class="email-link" data-user="avnishy84" data-domain="gmail.com"
+                    aria-label="Email Avnish Yadav"><i class="fas fa-envelope" aria-hidden="true"></i></a>
             </div>
-            <p>&copy; 2025 Avnish Yadav. All rights reserved.</p>
+            <p>&copy; <span class="current-year">2026</span> Avnish Yadav. All rights reserved.</p>
         </div>
     </footer>
-
-    <script>
-        try {
-            const t = localStorage.getItem('theme');
-            if (t === 'light') document.body.classList.remove('dark');
-        } catch(_) {}
-
-        const starfield = document.querySelector('.starfield');
-        for (let i = 0; i < 150; i++) {
-            const s = document.createElement('div');
-            s.classList.add('star');
-            s.style.top = `${Math.random() * window.innerHeight}px`;
-            s.style.left = `${Math.random() * window.innerWidth}px`;
-            s.style.width = `${Math.random() * 2 + 1}px`;
-            s.style.height = s.style.width;
-            starfield.appendChild(s);
-        }
-
-        document.addEventListener('mousemove', function(e) {
-            const star = document.createElement('div');
-            star.classList.add('falling-star');
-            const size = Math.random() * 3 + 3;
-            star.style.width = `${size}px`;
-            star.style.height = `${size}px`;
-            star.style.left = `${e.clientX}px`;
-            star.style.top = `${e.clientY}px`;
-            star.style.setProperty('--offsetX', `${Math.random() * 200 - 100}px`);
-            star.style.setProperty('--offsetY', `${Math.random() * 200 + 100}px`);
-            document.body.appendChild(star);
-            star.addEventListener('animationend', () => star.remove());
-        });
-    </script>
 </body>
+
 </html>

@@ -1,65 +1,82 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="google-site-verification" content="g9Wm09oArip0L0kcpdxdlOXMjnWOHNII-H-66Lp4HK4" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>One Note: Fast Secure Note-Taking App — Avnish Yadav</title>
-    <meta name="description" content="One Note: a fast, secure note-taking web app built by Avnish Yadav with cloud sync, rich text formatting, Firebase auth, and a hidden Snake game easter egg." />
-    <meta name="author" content="Avnish Yadav" />
-    <meta name="robots" content="index, follow" />
+    <title>One Note — Avnish Yadav</title>
+    <meta name="description"
+        content="One Note is a fast, framework-free note-taking web app built with Vanilla JavaScript and Firebase Realtime Database, featuring rich text, auth, and offline sync." />
     <link rel="canonical" href="https://avnish-portfolio-c14e6.web.app/projects/one-note.html" />
-    <link rel="icon" href="../images/favicon.ico" />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="One Note: Fast Secure Note-Taking App — Avnish Yadav" />
-    <meta property="og:description" content="One Note: a fast, secure note-taking web app built by Avnish Yadav with cloud sync, rich text formatting, Firebase auth, and a hidden Snake game easter egg." />
+    <meta property="og:title" content="One Note — Avnish Yadav" />
+    <meta property="og:description"
+        content="Fast, framework-free note-taking web app with Firebase cloud sync, rich text formatting, keyboard shortcuts, and a hidden Snake game." />
     <meta property="og:url" content="https://avnish-portfolio-c14e6.web.app/projects/one-note.html" />
-    <meta property="og:image" content="https://avnish-portfolio-c14e6.web.app/images/avnish-transparent.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="One Note: Fast Secure Note-Taking App — Avnish Yadav" />
-    <meta name="twitter:description" content="One Note: a fast, secure note-taking web app built by Avnish Yadav with cloud sync, rich text formatting, Firebase auth, and a hidden Snake game easter egg." />
-    <meta name="twitter:image" content="https://avnish-portfolio-c14e6.web.app/images/avnish-transparent.png" />
+    <meta property="og:image" content="https://avnish-portfolio-c14e6.web.app/images/og-image.png" />
+    <script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.remove('dark'); } catch (_) { }</script>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script defer src="../js/app.js"></script>
 </head>
-<body class="dark">
-    <div class="starfield"></div>
 
-    <nav>
+<body class="dark">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="starfield" aria-hidden="true"></div>
+
+    <nav aria-label="Primary navigation">
         <div class="container nav-inner">
-            <a href="../index.html" class="brand">AY</a>
-            <ul>
+            <a href="../index.html" class="brand" aria-label="Avnish Yadav homepage">AY</a>
+            <ul id="primary-nav">
                 <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#case-study">Case Study</a></li>
                 <li><a href="../index.html#skills">Skills</a></li>
                 <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
                 <li><a href="../index.html#contact">Contact</a></li>
             </ul>
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode"
+                    aria-pressed="true" title="Switch to light mode">☀️</button>
+                <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="primary-nav">☰</button>
+            </div>
         </div>
     </nav>
 
     <header class="project-detail-hero">
         <div class="container">
-            <span class="emoji">📝</span>
-            <h1>One Note — Avnish Yadav</h1>
-            <p>A simple, fast, and secure note-taking app built to boost productivity — with cloud sync, rich text, and even a hidden Snake game.</p>
+            <span class="emoji" aria-hidden="true">📝</span>
+            <h1>One Note</h1>
+            <p>A simple, fast, and secure note-taking app built to boost productivity — with cloud sync, rich text, and
+                even a hidden Snake game.</p>
             <div class="hero-links">
-                <a href="https://notepad-2-e34b1.web.app/" target="_blank" class="btn-primary">Demo</a>
-                <a href="https://github.com/avnishy84/notepad-2" target="_blank" class="btn-outline">GitHub</a>
+                <a href="https://notepad-2-e34b1.web.app/" target="_blank" rel="noopener noreferrer"
+                    class="btn-primary">Live Demo</a>
+                <a href="https://github.com/avnishy84/notepad-2" target="_blank" rel="noopener noreferrer"
+                    class="btn-outline"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
             </div>
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <div class="detail-section">
             <div class="container">
                 <a href="../index.html#projects" class="back-link">← Back to Projects</a>
                 <h2>Overview</h2>
-                <p>One Note is a productivity-focused note-taking web application that combines the simplicity of a plain text editor with the power of cloud sync and rich formatting. It was built to solve a common problem: most note apps are either too complex or too limited. One Note sits in the sweet spot — fast to open, easy to use, and reliable enough to trust with your important notes.</p>
+                <p>One Note is a productivity-focused note-taking web application that combines the simplicity of a
+                    plain text editor with the power of cloud sync and rich formatting. It was built to solve a common
+                    problem: most note apps are either too complex or too limited. One Note sits in the sweet spot —
+                    fast to open, easy to use, and reliable enough to trust with your important notes.</p>
                 <div class="highlight-box">
-                    <p>"Built with Vanilla JavaScript and Firebase — no frameworks, no bloat. Just fast, clean, and it works."</p>
+                    <p>"Built with Vanilla JavaScript and Firebase — no frameworks, no bloat. Just fast, clean, and it
+                        works."</p>
                 </div>
             </div>
         </div>
@@ -67,7 +84,9 @@
         <div class="detail-section">
             <div class="container">
                 <h2>The Problem</h2>
-                <p>Most note-taking tools fall into one of two traps: they're either heavyweight apps that take time to load and require accounts, or they're bare-bones editors that lose your data when you close the tab. There was a gap for something that:</p>
+                <p>Most note-taking tools fall into one of two traps: they're either heavyweight apps that take time to
+                    load and require accounts, or they're bare-bones editors that lose your data when you close the tab.
+                    There was a gap for something that:</p>
                 <ul>
                     <li>Opens instantly in the browser</li>
                     <li>Saves automatically to the cloud</li>
@@ -118,7 +137,9 @@
                     <span class="tech-tag">Firebase Realtime DB</span>
                     <span class="tech-tag">Firebase Hosting</span>
                 </div>
-                <p style="margin-top: 1.25rem;">Deliberately built without any JavaScript framework. The goal was to keep the bundle small, the load time fast, and the code easy to maintain. Firebase handles authentication and real-time data sync without needing a custom backend.</p>
+                <p style="margin-top: 1.25rem;">Deliberately built without any JavaScript framework. The goal was to
+                    keep the bundle small, the load time fast, and the code easy to maintain. Firebase handles
+                    authentication and real-time data sync without needing a custom backend.</p>
             </div>
         </div>
 
@@ -126,7 +147,8 @@
             <div class="container">
                 <h2>What I Learned</h2>
                 <ul>
-                    <li>How to implement rich text editing using the browser's native <code>contenteditable</code> API</li>
+                    <li>How to implement rich text editing using the browser's native <code>contenteditable</code> API
+                    </li>
                     <li>Firebase real-time sync patterns and offline persistence</li>
                     <li>Building secure auth flows without a backend</li>
                     <li>Keeping UX simple while adding depth through keyboard shortcuts and hidden features</li>
@@ -138,47 +160,18 @@
     <footer>
         <div class="container">
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/avnishy84/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/avnishy84" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.instagram.com/avnish__yadav/" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="mailto:avnishy84@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
-                <a href="https://wa.me/917007355540" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                <a href="tel:+917007355540" target="_blank" aria-label="Call +91-7007355540"><i class="fas fa-phone"></i></a>
+                <a href="https://www.linkedin.com/in/avnishy84/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/avnishy84" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/avnish__yadav/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="../index.html#contact" class="email-link" data-user="avnishy84" data-domain="gmail.com"
+                    aria-label="Email Avnish Yadav"><i class="fas fa-envelope" aria-hidden="true"></i></a>
             </div>
-            <p>&copy; 2025 Avnish Yadav. All rights reserved.</p>
+            <p>&copy; <span class="current-year">2026</span> Avnish Yadav. All rights reserved.</p>
         </div>
     </footer>
-
-    <script>
-        try {
-            const t = localStorage.getItem('theme');
-            if (t === 'light') document.body.classList.remove('dark');
-        } catch(_) {}
-
-        const starfield = document.querySelector('.starfield');
-        for (let i = 0; i < 150; i++) {
-            const s = document.createElement('div');
-            s.classList.add('star');
-            s.style.top = `${Math.random() * window.innerHeight}px`;
-            s.style.left = `${Math.random() * window.innerWidth}px`;
-            s.style.width = `${Math.random() * 2 + 1}px`;
-            s.style.height = s.style.width;
-            starfield.appendChild(s);
-        }
-
-        document.addEventListener('mousemove', function(e) {
-            const star = document.createElement('div');
-            star.classList.add('falling-star');
-            const size = Math.random() * 3 + 3;
-            star.style.width = `${size}px`;
-            star.style.height = `${size}px`;
-            star.style.left = `${e.clientX}px`;
-            star.style.top = `${e.clientY}px`;
-            star.style.setProperty('--offsetX', `${Math.random() * 200 - 100}px`);
-            star.style.setProperty('--offsetY', `${Math.random() * 200 + 100}px`);
-            document.body.appendChild(star);
-            star.addEventListener('animationend', () => star.remove());
-        });
-    </script>
 </body>
+
 </html>
