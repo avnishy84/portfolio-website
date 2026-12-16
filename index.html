@@ -181,9 +181,9 @@
                         notifications scale independently with dead-letter recovery and CloudWatch observability.
                     </p>
 
-                    <div class="case-study-diagram">
-                        <svg viewBox="0 0 920 260" role="img"
-                            aria-label="EleVia Modernisation architecture diagram: API trigger sends events to Workflow Engine Lambda on .NET 10, which queues tasks in Amazon SQS with a Dead Letter Queue, consumed by Action Processor Lambda with Handlebars templates, sending emails via Amazon SES and delivering Notifications, monitored across all stages by CloudWatch.">
+                    <div class="case-study-diagram" role="img"
+                        aria-label="EleVia Modernisation architecture diagram: API trigger sends events to Workflow Engine Lambda on .NET 10, which queues tasks in Amazon SQS with a Dead Letter Queue, consumed by Action Processor Lambda with Handlebars templates, sending emails via Amazon SES and delivering Notifications, monitored across all stages by CloudWatch.">
+                        <svg class="diagram-desktop" viewBox="0 0 920 260" aria-hidden="true">
                             <defs>
                                 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7"
                                     markerHeight="7" orient="auto-start-reverse">
@@ -271,6 +271,97 @@
                                 <text x="459" y="233" text-anchor="middle" fill="var(--color-text)" font-size="12"
                                     font-weight="600">Amazon CloudWatch — Structured Logs, Pipeline Metrics &amp; DLQ
                                     Alerting</text>
+                            </g>
+                        </svg>
+
+                        <svg class="diagram-mobile" viewBox="0 0 340 532" aria-hidden="true">
+                            <defs>
+                                <marker id="arrow-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5"
+                                    markerHeight="6.5" orient="auto-start-reverse">
+                                    <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+                                </marker>
+                            </defs>
+                            <g style="color: var(--color-accent);">
+                                <!-- 1. API Trigger -->
+                                <rect x="45" y="10" width="250" height="54" rx="12" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.6" />
+                                <text x="170" y="33" text-anchor="middle" fill="var(--color-text)" font-size="13.5"
+                                    font-weight="700">API Trigger</text>
+                                <text x="170" y="51" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="11.5">REST / Events</text>
+
+                                <line x1="170" y1="64" x2="170" y2="88" stroke="currentColor" stroke-width="1.8"
+                                    marker-end="url(#arrow-m)" />
+
+                                <!-- 2. Workflow Engine -->
+                                <rect x="45" y="92" width="250" height="68" rx="12" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.6" />
+                                <text x="170" y="116" text-anchor="middle" fill="var(--color-text)" font-size="13.5"
+                                    font-weight="700">Workflow Engine</text>
+                                <text x="170" y="134" text-anchor="middle" fill="var(--color-accent)" font-size="11.5"
+                                    font-weight="600">AWS Lambda · .NET 10</text>
+                                <text x="170" y="150" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="11">AWS CDK IaC</text>
+
+                                <line x1="170" y1="160" x2="170" y2="184" stroke="currentColor" stroke-width="1.8"
+                                    marker-end="url(#arrow-m)" />
+
+                                <!-- 3. SQS + DLQ side-by-side -->
+                                <rect x="14" y="188" width="176" height="56" rx="12" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.6" />
+                                <text x="102" y="212" text-anchor="middle" fill="var(--color-text)" font-size="13.5"
+                                    font-weight="700">Amazon SQS</text>
+                                <text x="102" y="230" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="11.5">Async Queue</text>
+
+                                <line x1="190" y1="216" x2="220" y2="216" stroke="currentColor" stroke-width="1.6"
+                                    stroke-dasharray="4 3" marker-end="url(#arrow-m)" />
+                                <rect x="224" y="193" width="102" height="46" rx="10" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 3" />
+                                <text x="275" y="220" text-anchor="middle" fill="var(--color-text)" font-size="12.5"
+                                    font-weight="600">SQS DLQ</text>
+
+                                <line x1="102" y1="244" x2="102" y2="262" stroke="currentColor" stroke-width="1.8" />
+                                <line x1="102" y1="262" x2="170" y2="262" stroke="currentColor" stroke-width="1.8" />
+                                <line x1="170" y1="262" x2="170" y2="274" stroke="currentColor" stroke-width="1.8"
+                                    marker-end="url(#arrow-m)" />
+
+                                <!-- 4. Action Processor -->
+                                <rect x="45" y="278" width="250" height="68" rx="12" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.6" />
+                                <text x="170" y="302" text-anchor="middle" fill="var(--color-text)" font-size="13.5"
+                                    font-weight="700">Action Processor</text>
+                                <text x="170" y="320" text-anchor="middle" fill="var(--color-accent)" font-size="11.5"
+                                    font-weight="600">AWS Lambda · .NET 10</text>
+                                <text x="170" y="336" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="11">Handlebars Engine</text>
+
+                                <line x1="170" y1="346" x2="170" y2="370" stroke="currentColor" stroke-width="1.8"
+                                    marker-end="url(#arrow-m)" />
+
+                                <!-- 5. Email (SES) + Notifications -->
+                                <rect x="14" y="374" width="152" height="54" rx="10" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.6" />
+                                <text x="90" y="397" text-anchor="middle" fill="var(--color-text)" font-size="12.5"
+                                    font-weight="700">Email (SES)</text>
+                                <text x="90" y="415" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="10.5">Templated Outbound</text>
+
+                                <line x1="166" y1="401" x2="190" y2="401" stroke="currentColor" stroke-width="1.6"
+                                    marker-end="url(#arrow-m)" />
+
+                                <rect x="194" y="374" width="132" height="54" rx="10" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.6" />
+                                <text x="260" y="405" text-anchor="middle" fill="var(--color-text)" font-size="12.5"
+                                    font-weight="700">Notifications</text>
+
+                                <!-- CloudWatch Observability Bar -->
+                                <rect x="14" y="454" width="312" height="62" rx="10" fill="var(--color-pill-bg)"
+                                    stroke="currentColor" stroke-width="1.2" />
+                                <text x="170" y="481" text-anchor="middle" fill="var(--color-text)" font-size="12"
+                                    font-weight="700">Amazon CloudWatch</text>
+                                <text x="170" y="500" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="11">Structured Logs, Metrics &amp; DLQ Alerting</text>
                             </g>
                         </svg>
                     </div>
@@ -775,6 +866,10 @@
                         <button type="submit">Send Message</button>
                         <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                     </form>
+                    <div class="shaping-matrix-wrap">
+                        <canvas id="shaping-matrix" class="shaping-matrix" tabindex="0" role="img"
+                            aria-label="Interactive dot-matrix display reading Shaping Next Gen. Hover or click to interact."></canvas>
+                    </div>
                 </div>
             </div>
         </section>
