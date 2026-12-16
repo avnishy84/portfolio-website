@@ -1,202 +1,406 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="google-site-verification" content="g9Wm09oArip0L0kcpdxdlOXMjnWOHNII-H-66Lp4HK4" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Avnish Yadav Portfolio — Software Engineer & Full-Stack Developer</title>
-    <meta name="description" content="Avnish Yadav's portfolio — Software Engineer and Full-Stack Developer with 4+ years in C#, .NET, and JavaScript. Explore projects, experience, and contact." />
-    <meta name="author" content="Avnish Yadav" />
-    <meta name="robots" content="index, follow" />
-    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <title>Avnish Yadav — Full-Stack .NET &amp; React Engineer</title>
+    <meta name="description"
+        content="Full-stack Software Engineer specializing in .NET, React, AWS event-driven systems, and AI developer tooling that helps engineering teams ship faster." />
     <link rel="canonical" href="https://avnish-portfolio-c14e6.web.app/" />
-    <link rel="icon" href="/images/favicon.ico" />
+
+    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Avnish Yadav Portfolio — Software Engineer &amp; Full-Stack Developer" />
-    <meta property="og:description" content="Avnish Yadav's portfolio — Software Engineer and Full-Stack Developer with 4+ years in C#, .NET, and JavaScript. Explore projects, experience, and contact." />
+    <meta property="og:title" content="Avnish Yadav — Full-Stack .NET &amp; React Engineer" />
+    <meta property="og:description"
+        content="I build scalable .NET &amp; React systems and AI tools that make dev teams faster." />
     <meta property="og:url" content="https://avnish-portfolio-c14e6.web.app/" />
-    <meta property="og:image" content="https://avnish-portfolio-c14e6.web.app/images/avnish-transparent.png" />
+    <meta property="og:image" content="https://avnish-portfolio-c14e6.web.app/images/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Avnish Yadav Portfolio — Software Engineer &amp; Full-Stack Developer" />
-    <meta name="twitter:description" content="Avnish Yadav's portfolio — Software Engineer and Full-Stack Developer with 4+ years in C#, .NET, and JavaScript. Explore projects, experience, and contact." />
-    <meta name="twitter:image" content="https://avnish-portfolio-c14e6.web.app/images/avnish-transparent.png" />
+    <meta name="twitter:title" content="Avnish Yadav — Full-Stack .NET &amp; React Engineer" />
+    <meta name="twitter:description"
+        content="I build scalable .NET &amp; React systems and AI tools that make dev teams faster." />
+    <meta name="twitter:image" content="https://avnish-portfolio-c14e6.web.app/images/og-image.png" />
+
+    <!-- Apply saved theme before first paint -->
+    <script>
+        try {
+            if (localStorage.getItem('theme') === 'light') {
+                document.documentElement.classList.remove('dark');
+            }
+        } catch (_) { }
+    </script>
+
+    <!-- Structured Data (Person) -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Avnish Yadav",
+            "jobTitle": "Full-Stack Software Engineer",
+            "url": "https://avnish-portfolio-c14e6.web.app/",
+            "sameAs": [
+                "https://www.linkedin.com/in/avnishy84/",
+                "https://github.com/avnishy84"
+            ],
+            "knowsAbout": [
+                ".NET",
+                "C#",
+                "React",
+                "TypeScript",
+                "JavaScript",
+                "SQL Server",
+                "AWS Lambda",
+                "Amazon SQS",
+                "AWS CDK",
+                "AI Developer Tooling"
+            ]
+        }
+    </script>
+
     <link rel="stylesheet" href="css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;600;700;800&display=swap"
         rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;600;700;800&display=swap"
+            rel="stylesheet">
+    </noscript>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script>
-        (function () { emailjs.init({ publicKey: 'gIj6Ftc8C8QGNroUB' }); })();
-    </script>
-    <!-- Firebase compat CDN (no build step required) -->
-    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-analytics-compat.js"></script>
-    <script>
-        firebase.initializeApp({
-            apiKey: "AIzaSyA_CDm1YMIc7RIYMRiDRCD588CKq8-pf2Y",
-            authDomain: "avnish-portfolio-c14e6.firebaseapp.com",
-            projectId: "avnish-portfolio-c14e6",
-            storageBucket: "avnish-portfolio-c14e6.firebasestorage.app",
-            messagingSenderId: "177848360720",
-            appId: "1:177848360320:web:2bed36f4b2939070c47565",
-            measurementId: "G-WSJZHCD9SB"
-        });
-        firebase.analytics();
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Avnish Yadav",
-      "url": "https://avnish-portfolio-c14e6.web.app/",
-      "jobTitle": "Software Engineer",
-      "description": "Software Engineer portfolio of Avnish Yadav — Full-Stack Developer specializing in C#, .NET, and JavaScript.",
-      "sameAs": [
-        "https://www.linkedin.com/in/avnishy84/",
-        "https://github.com/avnishy84"
-      ],
-      "knowsAbout": ["C#", ".NET", "SQL Server", "JavaScript", "React", "Angular", "Prompt Engineering", "Generative AI"]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Avnish Yadav — Portfolio",
-      "url": "https://avnish-portfolio-c14e6.web.app/",
-      "author": {
-        "@type": "Person",
-        "name": "Avnish Yadav"
-      }
-    }
-    </script>
-
+    <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.12.0/firebase-analytics-compat.js"></script>
+    <script defer src="js/app.js"></script>
 </head>
 
 <body class="dark">
-    <div class="starfield"></div>
-    <nav>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="starfield" aria-hidden="true"></div>
+
+    <nav aria-label="Primary navigation">
         <div class="container nav-inner">
-            <a href="#" class="brand" aria-label="Homepage">AY</a>
-            <!-- <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button> -->
-            <ul>
+            <a href="#" class="brand" aria-label="Avnish Yadav homepage">AY</a>
+            <ul id="primary-nav">
                 <li><a href="#about">About</a></li>
+                <li><a href="#case-study">Case Study</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#ai">AI</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#research">Research</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <!-- <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode"
-                title="Toggle dark mode">🌙</button> -->
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode"
+                    aria-pressed="true" title="Switch to light mode">☀️</button>
+                <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="primary-nav">☰</button>
+            </div>
         </div>
     </nav>
 
     <header>
         <div class="container">
             <div class="hero-avatar">
-                <div class="profile-image" aria-hidden="true"><img src="./images/avnish-transparent.png" alt="Avnish Yadav — Software Engineer Portfolio" width="220" height="220"></div>
+                <div class="profile-image">
+                    <img src="./images/avnish-transparent.png"
+                        alt="Portrait of Avnish Yadav, Full-Stack .NET and React Software Engineer" width="484"
+                        height="515" decoding="async" />
+                </div>
             </div>
             <h1><span class="hero-greeting">Hi, I'm</span> Avnish Yadav</h1>
-            <h2 class="hero-subtitle">Software Engineer Portfolio</h2>
-            <p class="hero-tagline">Software Engineer &nbsp;·&nbsp; Full-Stack Developer &nbsp;·&nbsp; Agentic AI Architect</p>
-            <div class="exp-pill" data-exp="pill-aria" aria-label="4 years and 8 months of experience" role="status">
-                <span class="exp-pill__nums" data-exp="pill-text"><span class="exp-num">4&nbsp;yrs</span><span class="exp-num">8&nbsp;mos</span><span class="exp-pill__label">of experience</span></span>
+            <!-- Alternative hero taglines:
+                 Alt 1: Full-stack .NET & React engineer building AI developer tools and modernizing enterprise platforms.
+                 Alt 2: Full-stack .NET + React engineer turning legacy systems into event-driven platforms and equipping teams with practical AI tooling. -->
+            <p class="hero-tagline">I build scalable .NET &amp; React systems and AI tools that make dev teams faster.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="cta">View My Work</a>
+                <!-- TODO: Place your PDF resume at /resume/Avnish-Yadav-Resume.pdf -->
+                <a href="/resume/Avnish-Yadav-Resume.pdf" class="cta-secondary" download="Avnish-Yadav-Resume.pdf">
+                    <i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download Resume
+                </a>
             </div>
-            <a href="#projects" class="cta">View My Work</a>
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <section id="about">
             <div class="container">
                 <h2>About Me</h2>
                 <div class="about-content">
                     <div class="profile-image">
-                        <img src="./images/avnish-transparent.png" alt="Avnish Yadav — Software Engineer Portfolio" width="300" height="300">
+                        <img src="./images/avnish-transparent.png" alt="Avnish Yadav headshot in dark studio lighting"
+                            width="484" height="515" loading="lazy" decoding="async" />
                     </div>
                     <div class="about-text">
-                        <p>I'm a Software Engineer with <span data-exp="about-span">4 years 8 months</span> of experience developing and supporting enterprise
-                            applications using C#, .NET, SQL Server, and JavaScript frameworks. I specialize in
-                            debugging production issues, optimizing database performance, and maintaining complex legacy
-                            systems while driving modernization initiatives.</p>
-                        <p>Currently exploring AI-driven development including Generative AI, LLM integration, and
-                            AI-assisted automation to enhance modern software systems. I'm passionate about leveraging
-                            prompt engineering and agentic AI tools to accelerate development workflows and solve
-                            real-world problems. This Avnish Yadav portfolio showcases projects built across the full stack — from enterprise .NET systems to AI-powered web apps.</p>
-                        <p>Recently, I've been building AI agents, workflow tools and MCP servers, and training developers to use AI effectively.</p>
+                        <p>I'm a Full-Stack Software Engineer with <span data-exp-duration>4+ years</span> of experience
+                            building, supporting, and modernizing enterprise applications using C#, .NET, React, and
+                            SQL Server. At Aloha Technology, I work across both legacy maintenance and cloud
+                            modernization — optimizing database performance, resolving full-stack production issues, and
+                            transitioning complex workflows to event-driven services.</p>
+                        <p style="margin-top: 1rem;">Alongside product engineering, I build practical AI developer
+                            tooling and help engineering teams adopt spec-driven, LLM-assisted workflows cleanly. From
+                            agentic IDE specifications to custom productivity utilities, I focus on reliable engineering
+                            practices that help developers ship faster without sacrificing quality.</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Featured Case Study: EleVia Modernisation -->
+        <section id="case-study">
+            <div class="container">
+                <h2>Featured Case Study</h2>
+                <article class="case-study-card">
+                    <div class="case-study-header">
+                        <div>
+                            <span class="case-study-eyebrow">Enterprise Cloud Modernisation · Aloha Technology</span>
+                            <h3>EleVia Modernisation — Event-Driven Workflow &amp; Notification Pipeline</h3>
+                        </div>
+                        <div class="tl-tags" style="margin-bottom: 0;">
+                            <span>.NET 10</span>
+                            <span>AWS Lambda</span>
+                            <span>Amazon SQS &amp; DLQ</span>
+                            <span>Amazon SES</span>
+                            <span>AWS CDK</span>
+                            <span>Handlebars</span>
+                            <span>CloudWatch</span>
+                        </div>
+                    </div>
+
+                    <p class="case-study-summary">
+                        Re-architecting legacy enterprise billing and collections workflows into a decoupled,
+                        event-driven serverless pipeline on AWS. Built with .NET 10 Lambdas, infrastructure-as-code in
+                        AWS CDK, and a Handlebars template engine so workflow triggers, async actions, and email
+                        notifications scale independently with dead-letter recovery and CloudWatch observability.
+                    </p>
+
+                    <div class="case-study-diagram">
+                        <svg viewBox="0 0 920 260" role="img"
+                            aria-label="EleVia Modernisation architecture diagram: API trigger sends events to Workflow Engine Lambda on .NET 10, which queues tasks in Amazon SQS with a Dead Letter Queue, consumed by Action Processor Lambda with Handlebars templates, sending emails via Amazon SES and delivering Notifications, monitored across all stages by CloudWatch.">
+                            <defs>
+                                <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7"
+                                    markerHeight="7" orient="auto-start-reverse">
+                                    <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+                                </marker>
+                            </defs>
+
+                            <!-- Main Pipeline Row -->
+                            <g style="color: var(--color-accent);">
+                                <!-- 1. API Trigger -->
+                                <rect x="16" y="42" width="124" height="68" rx="12" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.8" />
+                                <text x="78" y="72" text-anchor="middle" fill="var(--color-text)" font-size="13"
+                                    font-weight="700">API Trigger</text>
+                                <text x="78" y="92" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="11">REST / Events</text>
+
+                                <line x1="140" y1="76" x2="174" y2="76" stroke="currentColor" stroke-width="2"
+                                    marker-end="url(#arrow)" />
+
+                                <!-- 2. Workflow Engine -->
+                                <rect x="178" y="34" width="150" height="84" rx="12" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.8" />
+                                <text x="253" y="64" text-anchor="middle" fill="var(--color-text)" font-size="13"
+                                    font-weight="700">Workflow Engine</text>
+                                <text x="253" y="83" text-anchor="middle" fill="var(--color-accent)" font-size="11"
+                                    font-weight="600">AWS Lambda · .NET 10</text>
+                                <text x="253" y="101" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="10.5">AWS CDK IaC</text>
+
+                                <line x1="328" y1="76" x2="362" y2="76" stroke="currentColor" stroke-width="2"
+                                    marker-end="url(#arrow)" />
+
+                                <!-- 3. SQS -->
+                                <rect x="366" y="42" width="118" height="68" rx="12" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.8" />
+                                <text x="425" y="72" text-anchor="middle" fill="var(--color-text)" font-size="13"
+                                    font-weight="700">Amazon SQS</text>
+                                <text x="425" y="92" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="11">Async Queue</text>
+
+                                <!-- DLQ branch -->
+                                <line x1="425" y1="110" x2="425" y2="144" stroke="currentColor" stroke-width="1.8"
+                                    stroke-dasharray="4 3" marker-end="url(#arrow)" />
+                                <rect x="366" y="148" width="118" height="44" rx="10" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 3" />
+                                <text x="425" y="175" text-anchor="middle" fill="var(--color-text)" font-size="12"
+                                    font-weight="600">SQS DLQ</text>
+
+                                <line x1="484" y1="76" x2="518" y2="76" stroke="currentColor" stroke-width="2"
+                                    marker-end="url(#arrow)" />
+
+                                <!-- 4. Action Processor -->
+                                <rect x="522" y="34" width="154" height="84" rx="12" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.8" />
+                                <text x="599" y="64" text-anchor="middle" fill="var(--color-text)" font-size="13"
+                                    font-weight="700">Action Processor</text>
+                                <text x="599" y="83" text-anchor="middle" fill="var(--color-accent)" font-size="11"
+                                    font-weight="600">AWS Lambda · .NET 10</text>
+                                <text x="599" y="101" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="10.5">Handlebars Engine</text>
+
+                                <line x1="676" y1="76" x2="710" y2="76" stroke="currentColor" stroke-width="2"
+                                    marker-end="url(#arrow)" />
+
+                                <!-- 5. Email (SES) + Notifications -->
+                                <rect x="714" y="20" width="188" height="50" rx="10" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.8" />
+                                <text x="808" y="43" text-anchor="middle" fill="var(--color-text)" font-size="12.5"
+                                    font-weight="700">Email (Amazon SES)</text>
+                                <text x="808" y="59" text-anchor="middle" fill="var(--color-text-muted)"
+                                    font-size="10.5">Templated Outbound</text>
+
+                                <line x1="808" y1="70" x2="808" y2="88" stroke="currentColor" stroke-width="1.8"
+                                    marker-end="url(#arrow)" />
+
+                                <rect x="714" y="92" width="188" height="46" rx="10" fill="var(--color-soft)"
+                                    stroke="currentColor" stroke-width="1.8" />
+                                <text x="808" y="120" text-anchor="middle" fill="var(--color-text)" font-size="12.5"
+                                    font-weight="700">Notifications</text>
+
+                                <!-- CloudWatch Observability Bar -->
+                                <rect x="16" y="212" width="886" height="34" rx="8" fill="var(--color-pill-bg)"
+                                    stroke="currentColor" stroke-width="1.2" />
+                                <text x="459" y="233" text-anchor="middle" fill="var(--color-text)" font-size="12"
+                                    font-weight="600">Amazon CloudWatch — Structured Logs, Pipeline Metrics &amp; DLQ
+                                    Alerting</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="case-study-points">
+                        <div class="case-study-point">
+                            <h4>Decoupled Serverless Execution</h4>
+                            <p>Separates API triggers from downstream processing using Amazon SQS and Dead-Letter
+                                Queues for resilient retries.</p>
+                        </div>
+                        <div class="case-study-point">
+                            <h4>Handlebars Template Engine</h4>
+                            <p>Renders dynamic, structured email and notification payloads cleanly inside the .NET 10
+                                Action Processor.</p>
+                        </div>
+                        <div class="case-study-point">
+                            <h4>Infrastructure as Code</h4>
+                            <p>Defined in AWS CDK (C#) alongside CloudWatch observability for repeatable environment
+                                deployments.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <section id="skills">
             <div class="container">
-                <h2>Skills & Technologies</h2>
+                <h2>Skills &amp; Technologies</h2>
                 <div class="skills-new">
 
                     <div class="skill-block">
                         <div class="skill-block-header">
-                            <span class="skill-block-icon">💻</span>
+                            <span class="skill-block-icon" aria-hidden="true">💻</span>
                             <h3>Languages</h3>
                         </div>
-                        <div class="skill-pills">
-                            <span>C#</span>
-                            <span>JavaScript</span>
-                            <span>SQL</span>
-                            <span>Python</span>
-                            <span>C++</span>
-                            <span>Java</span>
+                        <div class="skill-group">
+                            <span class="skill-group-label">Daily use</span>
+                            <div class="skill-pills skill-pills--primary">
+                                <span>C#</span>
+                                <span>JavaScript</span>
+                                <span>TypeScript</span>
+                                <span>SQL</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <span class="skill-group-label">Familiar</span>
+                            <div class="skill-pills">
+                                <span>Python</span>
+                                <span>C++</span>
+                                <span>Java</span>
+                            </div>
                         </div>
                     </div>
 
                     <div class="skill-block">
                         <div class="skill-block-header">
-                            <span class="skill-block-icon">⚙️</span>
-                            <h3>Frameworks & Tech</h3>
+                            <span class="skill-block-icon" aria-hidden="true">⚙️</span>
+                            <h3>Frameworks &amp; Tech</h3>
                         </div>
-                        <div class="skill-pills">
-                            <span>.NET</span>
-                            <span>React</span>
-                            <span>Angular</span>
-                            <span>Sencha Ext JS</span>
-                            <span>REST APIs</span>
-                            <span>WinForms</span>
-                            <span>Django</span>
+                        <div class="skill-group">
+                            <span class="skill-group-label">Daily use</span>
+                            <div class="skill-pills skill-pills--primary">
+                                <span>.NET</span>
+                                <span>React</span>
+                                <span>REST APIs</span>
+                                <span>HTML5 &amp; CSS3</span>
+                            </div>
                         </div>
-                    </div>
-
-                    <div class="skill-block">
-                        <div class="skill-block-header">
-                            <span class="skill-block-icon">🗄️</span>
-                            <h3>Database & Tools</h3>
-                        </div>
-                        <div class="skill-pills">
-                            <span>SQL Server</span>
-                            <span>Query Optimization</span>
-                            <span>Visual Studio</span>
-                            <span>Git</span>
-                            <span>SSMS</span>
-                            <span>Jira</span>
+                        <div class="skill-group">
+                            <span class="skill-group-label">Familiar</span>
+                            <div class="skill-pills">
+                                <span>Angular</span>
+                                <span>Sencha Ext JS</span>
+                                <span>WinForms</span>
+                                <span>Django</span>
+                                <span>Handlebars</span>
+                            </div>
                         </div>
                     </div>
 
                     <div class="skill-block">
                         <div class="skill-block-header">
-                            <span class="skill-block-icon">🤖</span>
-                            <h3>AI & Automation</h3>
+                            <span class="skill-block-icon" aria-hidden="true">🗄️</span>
+                            <h3>Cloud, Database &amp; Tools</h3>
                         </div>
-                        <div class="skill-pills">
-                            <span>Prompt Engineering</span>
-                            <span>LLM APIs</span>
-                            <span>Generative AI</span>
-                            <span>AI-Assisted Dev</span>
-                            <span>Agentic IDE</span>                            
+                        <div class="skill-group">
+                            <span class="skill-group-label">Daily use</span>
+                            <div class="skill-pills skill-pills--primary">
+                                <span>SQL Server</span>
+                                <span>AWS Lambda</span>
+                                <span>Amazon SQS</span>
+                                <span>AWS CDK</span>
+                                <span>Query Optimization</span>
+                                <span>Git</span>
+                                <span>Visual Studio</span>
+                                <span>SSMS</span>
+                                <span>Jira</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <span class="skill-group-label">Familiar</span>
+                            <div class="skill-pills">
+                                <span>Firebase</span>
+                                <span>Amazon SES</span>
+                                <span>CloudWatch</span>
+                                <span>Jest</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-block">
+                        <div class="skill-block-header">
+                            <span class="skill-block-icon" aria-hidden="true">🤖</span>
+                            <h3>AI &amp; Automation</h3>
+                        </div>
+                        <div class="skill-group">
+                            <span class="skill-group-label">Daily use</span>
+                            <div class="skill-pills skill-pills--primary">
+                                <span>AI-Assisted Dev</span>
+                                <span>Agentic IDEs</span>
+                                <span>Prompt Engineering</span>
+                                <span>LLM APIs</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <span class="skill-group-label">Familiar</span>
+                            <div class="skill-pills">
+                                <span>Generative AI</span>
+                                <span>Spec-Driven Workflows</span>
+                            </div>
                         </div>
                     </div>
 
@@ -208,7 +412,8 @@
         <section id="ai" aria-labelledby="ai-heading">
             <div class="container">
                 <h2 id="ai-heading">AI &amp; Agentic Engineering</h2>
-                <p class="section-subtitle">Building AI tools that make developers faster, and teaching teams how to use them.</p>
+                <p class="section-subtitle">Building AI tools that make developers faster, and teaching teams how to use
+                    them.</p>
 
                 <!-- Stat -->
                 <div class="ai-stat" aria-label="Up to 60% developer efficiency gain">
@@ -223,16 +428,19 @@
                     <div class="ai-card" role="listitem">
                         <div class="ai-card__icon" aria-hidden="true">
                             <!-- Robot / agent icon -->
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                                <rect x="3" y="8" width="18" height="12" rx="3"/>
-                                <path d="M8 8V6a4 4 0 0 1 8 0v2"/>
-                                <circle cx="9" cy="14" r="1.2" fill="currentColor" stroke="none"/>
-                                <circle cx="15" cy="14" r="1.2" fill="currentColor" stroke="none"/>
-                                <path d="M9 18h6"/>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                                focusable="false">
+                                <rect x="3" y="8" width="18" height="12" rx="3" />
+                                <path d="M8 8V6a4 4 0 0 1 8 0v2" />
+                                <circle cx="9" cy="14" r="1.2" fill="currentColor" stroke="none" />
+                                <circle cx="15" cy="14" r="1.2" fill="currentColor" stroke="none" />
+                                <path d="M9 18h6" />
                             </svg>
                         </div>
                         <h3 class="ai-card__title">AI Agents</h3>
-                        <p class="ai-card__body">Designing and shipping AI agents that handle repetitive engineering tasks alongside the team.</p>
+                        <p class="ai-card__body">Designing and shipping AI agents that handle repetitive engineering
+                            tasks alongside the team.</p>
                         <ul class="ai-chip-row" aria-label="Related topics">
                             <li>AI Agents</li>
                             <li>Developer Productivity</li>
@@ -242,16 +450,19 @@
                     <div class="ai-card" role="listitem">
                         <div class="ai-card__icon" aria-hidden="true">
                             <!-- Workflow / nodes icon -->
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                                <circle cx="5" cy="12" r="2.5"/>
-                                <circle cx="19" cy="6" r="2.5"/>
-                                <circle cx="19" cy="18" r="2.5"/>
-                                <path d="M7.4 11.1 16.6 6.9"/>
-                                <path d="M7.4 12.9 16.6 17.1"/>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                                focusable="false">
+                                <circle cx="5" cy="12" r="2.5" />
+                                <circle cx="19" cy="6" r="2.5" />
+                                <circle cx="19" cy="18" r="2.5" />
+                                <path d="M7.4 11.1 16.6 6.9" />
+                                <path d="M7.4 12.9 16.6 17.1" />
                             </svg>
                         </div>
                         <h3 class="ai-card__title">Workflow Tools &amp; MCP Servers</h3>
-                        <p class="ai-card__body">Building workflow automations and MCP servers that plug AI into the tools developers already use, for in-house and outsourced junior developers.</p>
+                        <p class="ai-card__body">Building workflow automations and MCP servers that plug AI into the
+                            tools developers already use, for in-house and outsourced junior developers.</p>
                         <ul class="ai-chip-row" aria-label="Related topics">
                             <li>MCP</li>
                             <li>Workflow Automation</li>
@@ -261,13 +472,16 @@
                     <div class="ai-card" role="listitem">
                         <div class="ai-card__icon" aria-hidden="true">
                             <!-- Training / book icon -->
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                                focusable="false">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
                             </svg>
                         </div>
                         <h3 class="ai-card__title">AI Training</h3>
-                        <p class="ai-card__body">Training developers to apply AI to everyday coding, debugging and development work — from prompting basics to agent-assisted workflows.</p>
+                        <p class="ai-card__body">Training developers to apply AI to everyday coding, debugging and
+                            development work — from prompting basics to agent-assisted workflows.</p>
                         <ul class="ai-chip-row" aria-label="Related topics">
                             <li>Team Training</li>
                             <li>Developer Productivity</li>
@@ -283,134 +497,155 @@
                 <h2>Featured Projects</h2>
                 <div class="projects-grid-new">
 
-                    <div class="pcard">
-                        <div class="pcard-top" style="--accent: #0ea5e9;">
-                            <span class="pcard-emoji"><img src="./images/compufy-logo.webp" alt="Compufy" style="width:2.4rem;height:2.4rem;object-fit:contain;border-radius:6px;"></span>
-                            <span class="pcard-badge">Angular · SSR</span>
-                        </div>
-                        <div class="pcard-body">
-                            <h3>Compufy Technology</h3>
-                            <p>Corporate marketing website built with Angular 18 SSR, Tailwind CSS, and Firebase. Features OnPush change detection, Angular Signals, lazy-loaded routes — and a hidden rocket game easter egg where you shoot DOM elements.</p>
-                            <div class="pcard-tags">
-                                <span>Angular 18</span><span>TypeScript</span><span>Tailwind</span><span>Firebase</span><span>SSR</span>
-                            </div>
-                        </div>
-                        <div class="pcard-footer">
-                            <a href="https://compufytech.web.app/" target="_blank" class="plink-primary">Live Demo</a>
-                            <a href="https://github.com/avnishy84" target="_blank" class="plink-ghost"><i class="fab fa-github"></i> GitHub</a>
-                            <a href="projects/compufy.html" class="plink-ghost">Read More →</a>
-                        </div>
-                    </div>
-
-                    <div class="pcard">
-                        <div class="pcard-top" style="--accent: #667eea;">
-                            <span class="pcard-emoji">📝</span>
-                            <span class="pcard-badge">Web App</span>
-                        </div>
-                        <div class="pcard-body">
-                            <h3>One Note</h3>
-                            <p>A simple, fast, and secure note-taking app built to boost productivity. Rich text
-                                formatting, keyboard shortcuts, cloud sync, secure auth, dark mode, note export — and a
-                                hidden Snake game.</p>
-                            <div class="pcard-tags">
-                                <span>JavaScript</span><span>Firebase</span><span>CSS3</span>
-                            </div>
-                        </div>
-                        <div class="pcard-footer">
-                            <a href="https://notepad-2-e34b1.web.app/" target="_blank" class="plink-primary">Live
-                                Demo</a>
-                            <a href="https://github.com/avnishy84/notepad-2" target="_blank" class="plink-ghost"><i
-                                    class="fab fa-github"></i> GitHub</a>
-                            <a href="projects/one-note.html" class="plink-ghost">Read More →</a>
-                        </div>
-                    </div>
-
-                    <div class="pcard">
+                    <!-- 1. TeamChatLogs -->
+                    <article class="pcard">
                         <div class="pcard-top" style="--accent: #11998e;">
-                            <span class="pcard-emoji">🗂️</span>
+                            <span class="pcard-emoji" aria-hidden="true">🗂️</span>
                             <span class="pcard-badge">Chrome Extension</span>
+                        </div>
+                        <div class="pcard-media">
+                            <img src="./images/projects/team-chat-logs.webp"
+                                alt="TeamChatLogs Chrome extension preview card" width="800" height="450" loading="lazy"
+                                decoding="async" />
                         </div>
                         <div class="pcard-body">
                             <h3>TeamChatLogs</h3>
-                            <p>Exports your full Microsoft Teams chat history to a clean plain-text file with one click.
-                                Solves Teams' virtualized DOM rendering with auto-scroll, deduplication, and noise
-                                removal. Built with 87 tests.</p>
+                            <p class="pcard-impact">Eliminates manual copy-pasting by exporting full Microsoft Teams
+                                chat histories across virtualized DOM scrolling in one click.</p>
+                            <p>Solves Teams' virtualized DOM rendering with incremental scroll loading, message
+                                deduplication, and UI noise removal, backed by 87 Jest and fast-check tests.</p>
                             <div class="pcard-tags">
                                 <span>MV3</span><span>JavaScript</span><span>Jest</span><span>DOM Scraping</span>
                             </div>
                         </div>
                         <div class="pcard-footer">
-                            <a href="#" target="_blank" class="plink-primary">Live Demo</a>
-                            <a href="https://github.com/avnishy84" target="_blank" class="plink-ghost"><i
-                                    class="fab fa-github"></i> GitHub</a>
+                            <!-- TODO: Add Chrome Web Store URL and TeamChatLogs GitHub repository URL -->
                             <a href="projects/team-chat-logs.html" class="plink-ghost">Read More →</a>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="pcard">
-                        <div class="pcard-top" style="--accent: #f7971e;">
-                            <span class="pcard-emoji">🌐</span>
-                            <span class="pcard-badge">AI-Built</span>
+                    <!-- 2. Compufy Technology -->
+                    <article class="pcard">
+                        <div class="pcard-top" style="--accent: #0ea5e9;">
+                            <span class="pcard-emoji"><img src="./images/compufy-logo.webp" alt="Compufy logo"
+                                    width="38" height="38" loading="lazy" decoding="async"
+                                    style="width:2.4rem;height:2.4rem;object-fit:contain;border-radius:6px;"></span>
+                            <span class="pcard-badge">Angular · SSR</span>
+                        </div>
+                        <div class="pcard-media">
+                            <img src="./images/projects/compufy.webp"
+                                alt="Compufy Technology Angular SSR website preview" width="800" height="450"
+                                loading="lazy" decoding="async" />
                         </div>
                         <div class="pcard-body">
-                            <h3>Portfolio Website</h3>
-                            <p>This site — fully responsive, dark mode, starfield animations, and Firebase hosting.
-                                Designed, developed, and deployed from scratch using HTML, CSS, Vanilla JavaScript,
-                                and Firebase.</p>
+                            <h3>Compufy Technology</h3>
+                            <p class="pcard-impact">Delivers fast first-paint SEO marketing pages via Angular 18 SSR
+                                and lazy-loaded routes.</p>
+                            <p>Corporate marketing site built with Angular 18 SSR, Tailwind CSS, OnPush change
+                                detection, Angular Signals, and Firebase — plus a hidden DOM-targeting rocket game
+                                easter egg.</p>
                             <div class="pcard-tags">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span><span>Kiro
-                                    AI</span>
+                                <span>Angular
+                                    18</span><span>TypeScript</span><span>Tailwind</span><span>Firebase</span><span>SSR</span>
                             </div>
                         </div>
                         <div class="pcard-footer">
-                            <a href="https://avnish-portfolio-c14e6.web.app/" target="_blank" class="plink-primary">Live
-                                Demo</a>
-                            <a href="https://github.com/avnishy84" target="_blank" class="plink-ghost"><i
-                                    class="fab fa-github"></i> GitHub</a>
-                            <a href="projects/portfolio.html" class="plink-ghost">Read More →</a>
+                            <a href="https://compufytech.web.app/" target="_blank" rel="noopener noreferrer"
+                                class="plink-primary">Live Demo</a>
+                            <!-- TODO: Add Compufy GitHub repository URL -->
+                            <a href="projects/compufy.html" class="plink-ghost">Read More →</a>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="pcard">
-                        <div class="pcard-top" style="--accent: #7c3aed;">
-                            <span class="pcard-emoji"><img src="./images/cvio.png" alt="CVio" style="width:2.4rem;height:2.4rem;object-fit:contain;border-radius:6px;background:rgba(255,255,255,0.65);padding:3px;"></span>
-                            <span class="pcard-badge">AI · SaaS</span>
+                    <!-- 3. One Note -->
+                    <article class="pcard">
+                        <div class="pcard-top" style="--accent: #667eea;">
+                            <span class="pcard-emoji" aria-hidden="true">📝</span>
+                            <span class="pcard-badge">Web App</span>
+                        </div>
+                        <div class="pcard-media">
+                            <img src="./images/projects/one-note.webp" alt="One Note web application preview"
+                                width="800" height="450" loading="lazy" decoding="async" />
                         </div>
                         <div class="pcard-body">
-                            <h3>CVio — AI Resume Builder</h3>
-                            <p>AI-powered resume builder with ATS scoring, GPT-4o optimization, role-based tailoring, LinkedIn comparison, and PDF/DOCX export. Built with Next.js 14, Firebase, and 27 property-based correctness tests.</p>
+                            <h3>One Note</h3>
+                            <p class="pcard-impact">Bridges ephemeral browser scratchpads and heavy note suites with
+                                instant load times and Firebase cloud sync.</p>
+                            <p>A fast, framework-free note-taking app with rich text formatting, keyboard shortcuts,
+                                secure auth, dark mode, plain-text export, and a hidden Snake game.</p>
                             <div class="pcard-tags">
-                                <span>Next.js 14</span><span>GPT-4o</span><span>Firebase</span><span>TypeScript</span><span>Puppeteer</span>
+                                <span>JavaScript</span><span>Firebase</span><span>CSS3</span>
                             </div>
                         </div>
                         <div class="pcard-footer">
-                            <a href="#" target="_blank" class="plink-primary">Live Demo</a>
-                            <a href="https://github.com/avnishy84/CVio" target="_blank" class="plink-ghost"><i class="fab fa-github"></i> GitHub</a>
-                            <a href="projects/cvio.html" class="plink-ghost">Read More →</a>
+                            <a href="https://notepad-2-e34b1.web.app/" target="_blank" rel="noopener noreferrer"
+                                class="plink-primary">Live Demo</a>
+                            <a href="https://github.com/avnishy84/notepad-2" target="_blank" rel="noopener noreferrer"
+                                class="plink-ghost"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            <a href="projects/one-note.html" class="plink-ghost">Read More →</a>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="pcard">
+                    <!-- 4. AI Dress Try-On -->
+                    <article class="pcard">
                         <div class="pcard-top" style="--accent: #ee0979;">
-                            <span class="pcard-emoji">💃</span>
+                            <span class="pcard-emoji" aria-hidden="true">💃</span>
                             <span class="pcard-badge">Generative AI</span>
+                        </div>
+                        <div class="pcard-media">
+                            <img src="./images/projects/ai-dress-tryon.webp"
+                                alt="AI Dress Try-On generative AI application preview" width="800" height="450"
+                                loading="lazy" decoding="async" />
                         </div>
                         <div class="pcard-body">
                             <h3>AI Dress Try-On</h3>
-                            <p>A virtual fitting room powered by Google Gemini Nano and Banana AI. Upload your photo and
-                                any dress image to get a realistic try-on result with smart styling suggestions and
-                                personalized recommendations.</p>
+                            <p class="pcard-impact">Addresses online apparel fit uncertainty by pairing on-device and
+                                cloud generative AI for virtual outfit previews.</p>
+                            <!-- TODO: Add concrete adoption or accuracy metrics if measured -->
+                            <p>Virtual fitting prototype powered by Google Gemini Nano and Banana AI. Upload a personal
+                                photo and garment image to preview try-on composites with styling suggestions.</p>
                             <div class="pcard-tags">
                                 <span>Gemini Nano</span><span>Banana AI</span><span>JavaScript</span><span>REST
                                     APIs</span>
                             </div>
                         </div>
                         <div class="pcard-footer">
-                            <a href="#" target="_blank" class="plink-primary">Live Demo</a>
-                            <a href="#" target="_blank" class="plink-ghost"><i class="fab fa-github"></i> GitHub</a>
+                            <!-- TODO: Add AI Dress Try-On Live Demo URL and GitHub repository URL -->
                             <a href="projects/ai-dress-tryon.html" class="plink-ghost">Read More →</a>
                         </div>
-                    </div>
+                    </article>
+
+                    <!-- 5. Portfolio Website -->
+                    <article class="pcard">
+                        <div class="pcard-top" style="--accent: #f7971e;">
+                            <span class="pcard-emoji" aria-hidden="true">🌐</span>
+                            <span class="pcard-badge">AI-Assisted</span>
+                        </div>
+                        <div class="pcard-media">
+                            <img src="./images/projects/portfolio.webp"
+                                alt="Avnish Yadav static portfolio website preview" width="800" height="450"
+                                loading="lazy" decoding="async" />
+                        </div>
+                        <div class="pcard-body">
+                            <h3>Portfolio Website</h3>
+                            <p class="pcard-impact">Delivers a fast, zero-build static engineering showcase with
+                                accessible theming and interactive architecture case studies.</p>
+                            <p>Designed around clean information hierarchy, WCAG-aware dual themes, reduced-motion
+                                support, and static Firebase Hosting — using AI tooling to accelerate iteration while
+                                retaining full engineering control.</p>
+                            <div class="pcard-tags">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span><span>AI-Assisted</span>
+                            </div>
+                        </div>
+                        <div class="pcard-footer">
+                            <a href="https://avnish-portfolio-c14e6.web.app/" target="_blank" rel="noopener noreferrer"
+                                class="plink-primary">Live Demo</a>
+                            <a href="https://github.com/avnishy84/portfolio-website" target="_blank"
+                                rel="noopener noreferrer" class="plink-ghost"><i class="fab fa-github"
+                                    aria-hidden="true"></i> GitHub</a>
+                            <a href="projects/portfolio.html" class="plink-ghost">Read More →</a>
+                        </div>
+                    </article>
 
                 </div>
             </div>
@@ -423,57 +658,42 @@
                 <div class="timeline">
 
                     <div class="tl-item">
-                        <div class="tl-marker">
-                            <span>🚀</span>
-                        </div>
-                        <div class="tl-card">
-                            <div class="tl-card-header">
-                                <div>
-                                    <h3>Full Stack Developer</h3>
-                                    <p class="tl-company">Aloha Technology — EleVia Modernisation</p>
-                                </div>
-                                <span class="tl-date">2026 – Present</span>
-                            </div>
-                            <div class="tl-tags">
-                                <span>React</span><span>TypeScript</span><span>.NET 10</span><span>AWS Lambda</span><span>DynamoDB</span><span>SQS</span><span>CDK</span>
-                            </div>
-                            <ul class="tl-list">
-                                <li>Building two production frontends — an AR Automation app (React 18, TypeScript, Vite, Tailwind) and a payment portal (Vue.js, Vuex) — both consuming REST APIs across dev / staging / production environments.</li>
-                                <li>Designed a fully event-driven async pipeline: API trigger → Workflow Engine → Action Processor → Email (SES) → Notifications, each stage a decoupled Lambda over SQS with <strong>DLQ + CloudWatch alarms</strong>.</li>
-                                <li>Architected a <strong>22-endpoint-group</strong> AR Automation API and a <strong>9-controller</strong> Payment API on .NET 10 Minimal APIs / MVC, deployed as AWS Lambda behind API Gateway with multi-tenant JWT auth.</li>
-                                <li>Built a custom Handlebars template engine exposing <strong>130+ dynamic properties</strong> across 9 data models, with per-tenant render caching and a visual template builder in the frontend.</li>
-                                <li>Decomposed backend into a versioned NuGet library chain (dto → data-access → services → consumers) and defined every service's infrastructure with AWS CDK (Lambda, SQS, DLQ, alarms, CodePipeline).</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="tl-item">
-                        <div class="tl-marker">
+                        <div class="tl-marker" aria-hidden="true">
                             <span>💼</span>
                         </div>
                         <div class="tl-card">
                             <div class="tl-card-header">
                                 <div>
-                                    <h3>Software Engineer</h3>
-                                    <p class="tl-company">Aloha Technology — EleVia Platform</p>
+                                    <h3>Aloha Technology — EleVia Platform</h3>
+                                    <p class="tl-progression">Software Engineer → Full Stack Developer (EleVia
+                                        Modernisation)</p>
+                                    <p class="tl-company">Pune, India</p>
                                 </div>
-                                <span class="tl-date">Jan 2024 – Present</span>
+                                <span class="tl-date">Jan 2022 – Present · <span data-exp-duration>4+ yrs</span></span>
                             </div>
                             <div class="tl-tags">
-                                <span>C#</span><span>.NET</span><span>React</span><span>Sencha Ext JS</span><span>SQL Server</span>
+                                <span>C#</span><span>.NET</span><span>React</span><span>AWS
+                                    Lambda</span><span>SQS</span><span>AWS CDK</span><span>Sencha Ext
+                                    JS</span><span>SQL Server</span>
                             </div>
                             <ul class="tl-list">
-                                <li>Working across two enterprise projects — legacy maintenance (Sencha Ext JS) and modernization (React).</li>
-                                <li>Optimized SQL queries and stored procedures, improving performance by up to <strong>30%</strong>.</li>
-                                <li>Led database normalization initiative, resulting in <strong>20% faster</strong> query response times.</li>
-                                <li>Resolved critical production issues across full stack — UI, APIs, and database layers.</li>
-                                <li>Refactored legacy code and enhanced validation logic to improve system stability.</li>
+                                <li>Working across two enterprise projects — legacy maintenance (Sencha Ext JS) and
+                                    modernization (React, .NET, AWS serverless workflows).</li>
+                                <li>Optimized SQL queries and stored procedures, improving performance by up to
+                                    <strong>30%</strong>.
+                                </li>
+                                <li>Led database normalization initiative, resulting in <strong>20% faster</strong>
+                                    query response times.</li>
+                                <li>Resolved critical production issues across full stack — UI, APIs, and database
+                                    layers.</li>
+                                <li>Refactored legacy code and enhanced validation logic to improve system stability.
+                                </li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="tl-item">
-                        <div class="tl-marker">
+                        <div class="tl-marker" aria-hidden="true">
                             <span>👨‍💻</span>
                         </div>
                         <div class="tl-card">
@@ -485,19 +705,22 @@
                                 <span class="tl-date">2022-2024</span>
                             </div>
                             <div class="tl-tags">
-                                <span>Angular</span><span>JavaScript</span><span>Python</span><span>REST APIs</span><span>Chrome Extension</span>
+                                <span>Angular</span><span>JavaScript</span><span>Python</span><span>REST
+                                    APIs</span><span>Chrome Extension</span>
                             </div>
+                            <!-- TODO: Add 1–2 quantified outcomes for the Make the Dot role -->
                             <ul class="tl-list">
                                 <li>Built full-stack application with Angular frontend and JavaScript backend.</li>
                                 <li>Enhanced Chrome extension using Python to automate browser workflows.</li>
-                                <li>Implemented RESTful communication, improving data flow reliability and performance.</li>
+                                <li>Implemented RESTful communication, improving data flow reliability and performance.
+                                </li>
                                 <li>Debugged cross-component issues, enhancing stability and user experience.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="tl-item">
-                        <div class="tl-marker">
+                        <div class="tl-marker" aria-hidden="true">
                             <span>🎓</span>
                         </div>
                         <div class="tl-card">
@@ -509,9 +732,10 @@
                                 <span class="tl-date">2017 – 2022</span>
                             </div>
                             <ul class="tl-list">
-                                <li><strong>MCA</strong> — AKTU, Lucknow &nbsp;·&nbsp; 2020–2022 &nbsp;·&nbsp; 77.80%</li>
-                                <li><strong>BCA</strong> — CSJMU, Kanpur &nbsp;·&nbsp; 2017–2020 &nbsp;·&nbsp; 63.00%</li>
-                                <li>Currently exploring Generative AI, LLMs, and AI-assisted development workflows.</li>
+                                <li><strong>MCA</strong> — AKTU, Lucknow &nbsp;·&nbsp; 2020–2022 &nbsp;·&nbsp; 77.80%
+                                </li>
+                                <li><strong>BCA</strong> — CSJMU, Kanpur &nbsp;·&nbsp; 2017–2020 &nbsp;·&nbsp; 63.00%
+                                </li>
                             </ul>
                         </div>
                     </div>
@@ -520,118 +744,37 @@
             </div>
         </section>
 
-
-        <section id="research">
-            <div class="container">
-                <h2>Research Papers</h2>
-                <p class="section-subtitle">Exploring AI, full-stack engineering, and software development through formal research.</p>
-                <div class="research-preview-grid">
-
-                    <a href="research-papers.html" class="research-preview-card">
-                        <div class="rpc-icon"><i class="fas fa-robot"></i></div>
-                        <div class="rpc-body">
-                            <span class="rpc-tag">AI · Full-Stack</span>
-                            <h3>Agentic AI in Software Development: A Spec-Driven Approach</h3>
-                            <p>How spec-driven development combined with LLM agents reduces development time while maintaining correctness guarantees through property-based testing.</p>
-                        </div>
-                        <span class="rpc-arrow"><i class="fas fa-arrow-right"></i></span>
-                    </a>
-
-                    <a href="research-papers.html" class="research-preview-card">
-                        <div class="rpc-icon"><i class="fas fa-database"></i></div>
-                        <div class="rpc-body">
-                            <span class="rpc-tag">Database · Performance</span>
-                            <h3>SQL Query Optimization Patterns in Enterprise .NET Applications</h3>
-                            <p>Systematic approach to identifying and resolving SQL performance anti-patterns, with empirical results showing up to 30% improvement in query response times.</p>
-                        </div>
-                        <span class="rpc-arrow"><i class="fas fa-arrow-right"></i></span>
-                    </a>
-
-                    <a href="research-papers.html" class="research-preview-card">
-                        <div class="rpc-icon"><i class="fas fa-vial"></i></div>
-                        <div class="rpc-body">
-                            <span class="rpc-tag">Full-Stack · Testing</span>
-                            <h3>Property-Based Testing for Frontend Applications: Patterns and Pitfalls</h3>
-                            <p>Practical patterns for applying property-based testing with fast-check to frontend JavaScript applications, including UI invariants and CI/CD integration.</p>
-                        </div>
-                        <span class="rpc-arrow"><i class="fas fa-arrow-right"></i></span>
-                    </a>
-
-                </div>
-                <div class="research-cta">
-                    <a href="research-papers.html" class="research-cta-btn">
-                        <i class="fas fa-book-open"></i> View All Research Papers
-                    </a>
-                </div>
-            </div>
-        </section>
-
-
         <section id="contact">
-            <div class="container">
+            <canvas id="spacetime-canvas" class="spacetime-canvas" aria-hidden="true"></canvas>
+            <div class="container contact-inner">
                 <h2>Get In Touch</h2>
-                <p style="    display: flex; color: #c7c9d1; justify-content: center;">I'm always interested in new opportunities and exciting projects. Let's
-                    connect and build
-                    something amazing together!</p>
-                <div class="contact-columns">
-                    <div class="contact-form-col linkedin-panel">
-                        <form id="contact-form">
-                            <input type="text" name="from_name" placeholder="Your Name" required />
-                            <input type="email" name="reply_to" placeholder="Your Email" required />
-                            <textarea name="message" placeholder="Your Message" required></textarea>
-                            <button type="submit">Send Message</button>
-                        </form>
-                    </div>
-                    <div class="linkedin-panel" aria-label="LinkedIn profile summary">
-                        <!-- Avatar -->
-                        <div class="lp-avatar-wrap">
-                            <img
-                                src="images/Linkedin.png"
-                                alt="Avnish Yadav's LinkedIn profile photo"
-                                class="lp-avatar"
-                                width="80" height="80"
-                                onerror="this.style.display='none';this.nextElementSibling.style.opacity='1'"
-                            />
-                            <div class="lp-avatar-fallback" aria-hidden="true">AY</div>
-                        </div>
-
-                        <!-- Identity -->
-                        <div class="lp-identity">
-                            <h3 class="lp-name">
-                                <i class="fab fa-linkedin" aria-hidden="true"></i>
-                                Avnish Yadav
-                            </h3>
-                            <p class="lp-role">Software Engineer · Full-Stack Developer</p>
-                            <a
-                                href="https://www.linkedin.com/in/avnishy84/"
-                                class="lp-profile-url"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label="Visit Avnish Yadav's LinkedIn profile"
-                            >linkedin.com/in/avnishy84</a>
-                        </div>
-
-                        <!-- Divider -->
-                        <hr class="lp-divider" aria-hidden="true" />
-
-                        <!-- Tagline / summary -->
-                        <p class="lp-summary">
-                            Full-Stack Developer (.NET + React) | Building Scalable Web Apps | AI-Integrated Solutions | SQL & Microservices
-                            <br>Software Engineer with <span data-exp="about-span"></span> building enterprise applications in C#, .NET, and JavaScript.
-                        </p>
-
-                        <!-- CTA -->
-                        <a
-                            href="https://www.linkedin.com/in/avnishy84/"
-                            class="lp-cta"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="Connect with Avnish Yadav on LinkedIn"
-                        >
-                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-                            Connect on LinkedIn
+                <div class="contact-content">
+                    <p class="contact-lead">I'm always interested in new opportunities, .NET / React architecture work,
+                        and AI developer tooling. Let's connect!</p>
+                    <div class="contact-actions">
+                        <!-- TODO: Place your PDF resume at /resume/Avnish-Yadav-Resume.pdf -->
+                        <a href="/resume/Avnish-Yadav-Resume.pdf" class="contact-action-btn"
+                            download="Avnish-Yadav-Resume.pdf">
+                            <i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download Resume
+                        </a>
+                        <a href="#contact-form" class="contact-action-btn email-link" data-user="avnishy84"
+                            data-domain="gmail.com" data-show-address="true" aria-label="Email Avnish Yadav">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> <span class="email-text">avnishy84 [at]
+                                gmail [dot] com</span>
                         </a>
                     </div>
+                    <form id="contact-form">
+                        <label for="contact-name" class="sr-only">Your Name</label>
+                        <input id="contact-name" type="text" name="from_name" placeholder="Your Name"
+                            autocomplete="name" required />
+                        <label for="contact-email" class="sr-only">Your Email</label>
+                        <input id="contact-email" type="email" name="reply_to" placeholder="Your Email"
+                            autocomplete="email" required />
+                        <label for="contact-message" class="sr-only">Your Message</label>
+                        <textarea id="contact-message" name="message" placeholder="Your Message" required></textarea>
+                        <button type="submit">Send Message</button>
+                        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                    </form>
                 </div>
             </div>
         </section>
@@ -640,314 +783,26 @@
     <footer>
         <div class="container">
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/avnishy84/" target="_blank">
-                    <i class="fab fa-linkedin"></i>
+                <a href="https://www.linkedin.com/in/avnishy84/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on LinkedIn">
+                    <i class="fab fa-linkedin" aria-hidden="true"></i>
                 </a>
-                <a href="https://github.com/avnishy84" target="_blank">
-                    <i class="fab fa-github"></i>
+                <a href="https://github.com/avnishy84" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on GitHub">
+                    <i class="fab fa-github" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.instagram.com/avnish__yadav/" target="_blank">
-                    <i class="fab fa-instagram"></i>
+                <a href="https://www.instagram.com/avnish__yadav/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
                 </a>
-                <a href="mailto:avnishy84@gmail.com" target="_blank">
-                    <i class="fas fa-envelope"></i>
+                <a href="#contact" class="email-link" data-user="avnishy84" data-domain="gmail.com"
+                    aria-label="Email Avnish Yadav">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
                 </a>
-                <a href="https://wa.me/917007355540" target="_blank" aria-label="WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
-                <a href="tel:+917007355540" target="_blank" aria-label="Call +91-7007355540">
-                    <i class="fas fa-phone"></i>
-                </a>
-                <button id="open-game" aria-label="Play a game" title="Play a game 🚀" style="background:none;border:none;cursor:pointer;color:inherit;font-size:1.3rem;padding:0.2rem 0.4rem;opacity:0.75;transition:opacity 0.2s,transform 0.2s;" onmouseover="this.style.opacity='1';this.style.transform='scale(1.2)'" onmouseout="this.style.opacity='0.75';this.style.transform='scale(1)'">
-                    <i class="fas fa-gamepad"></i>
-                </button>
             </div>
-            <p>&copy; 2025 Avnish Yadav. All rights reserved.</p>
+            <p>&copy; <span class="current-year">2026</span> Avnish Yadav. All rights reserved.</p>
         </div>
     </footer>
-
-    <!-- Game Overlay -->
-    <div id="game-overlay" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.92);flex-direction:column;align-items:center;justify-content:center;gap:0.75rem;">
-        <div id="game-header" style="display:flex;align-items:center;justify-content:space-between;width:min(480px,92vw);font-size:0.85rem;color:#c7c9d1;font-family:'Inter',sans-serif;">
-            <span id="score-display" style="font-weight:700;color:#FFC72C;font-size:1rem;">Score: 0</span>
-            <span id="hi-display" style="color:#957DAD;">Best: 0</span>
-            <button id="close-game" style="background:none;border:none;color:#c7c9d1;font-size:1.2rem;cursor:pointer;padding:0.25rem 0.5rem;border-radius:6px;transition:color 0.2s;font-family:'Inter',sans-serif;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#c7c9d1'">✕</button>
-        </div>
-        <canvas id="game-canvas" style="border:1.5px solid rgba(102,126,234,0.4);border-radius:12px;display:block;background:#050510;touch-action:none;"></canvas>
-        <div id="game-msg" style="font-size:0.9rem;color:#c7c9d1;text-align:center;min-height:1.4em;letter-spacing:0.02em;font-family:'Inter',sans-serif;"><span style="color:#FFC72C;font-weight:600;">Press Space / Tap</span> to start</div>
-        <div id="game-hint" style="font-size:0.75rem;color:#666;text-align:center;font-family:'Inter',sans-serif;">← → Arrow keys or tap sides to move · Dodge the asteroids 🪨</div>
-    </div>
-
-    <style>
-        .shake { animation: gshake 0.4s cubic-bezier(.36,.07,.19,.97) both; }
-        @keyframes gshake {
-            10%,90%{transform:translate3d(-1px,0,0)} 20%,80%{transform:translate3d(2px,0,0)}
-            30%,50%,70%{transform:translate3d(-4px,0,0)} 40%,60%{transform:translate3d(4px,0,0)}
-        }
-    </style>
-    <script>
-        const toggle = document.getElementById('theme-toggle');
-        if (toggle) {
-            toggle.addEventListener('click', () => {
-                document.body.classList.toggle('dark');
-            });
-        }
-    </script>
-    <script>
-        document.addEventListener('mousemove', function (e) {
-            const star = document.createElement('div');
-            star.classList.add('falling-star');
-
-            // Random size between 3px and 6px
-            const size = Math.random() * 3 + 3;
-            star.style.width = `${size}px`;
-            star.style.height = `${size}px`;
-
-            // Random offsets for falling direction
-            const offsetX = Math.random() * 200 - 100; // -100 to +100
-            const offsetY = Math.random() * 200 + 100; // 100 to 300
-
-            star.style.left = `${e.clientX}px`;
-            star.style.top = `${e.clientY}px`;
-            star.style.setProperty('--offsetX', `${offsetX}px`);
-            star.style.setProperty('--offsetY', `${offsetY}px`);
-
-            document.body.appendChild(star);
-
-            star.addEventListener('animationend', () => {
-                star.remove();
-            });
-        });
-        /* ======================== */
-        /* Deep Space Stars */
-        /* ======================== */
-
-        const starfield = document.querySelector('.starfield');
-
-        // Generate stars
-        for (let i = 0; i < 150; i++) {
-            const star = document.createElement('div');
-            star.classList.add('star');
-            star.style.top = `${Math.random() * window.innerHeight}px`;
-            star.style.left = `${Math.random() * window.innerWidth}px`;
-            star.style.width = `${Math.random() * 2 + 1}px`;
-            star.style.height = star.style.width;
-            starfield.appendChild(star);
-        }
-    </script>
-
-    <script src="js/app.js"></script>
-    <script type="module">
-        import { initExperience } from './js/experience.js';
-        initExperience();
-    </script>
-
-    <script>
-    // ── Portfolio Page Game ────────────────────────────────────────────────
-    (function() {
-        const overlay  = document.getElementById('game-overlay');
-        const canvas   = document.getElementById('game-canvas');
-        const ctx      = canvas.getContext('2d');
-        const scoreEl  = document.getElementById('score-display');
-        const hiEl     = document.getElementById('hi-display');
-        const msgEl    = document.getElementById('game-msg');
-
-        function setCanvasSize() {
-            const w = Math.min(480, window.innerWidth * 0.92);
-            canvas.width  = Math.floor(w);
-            canvas.height = Math.floor(w * 1.1);
-        }
-        setCanvasSize();
-        window.addEventListener('resize', () => { setCanvasSize(); if (!running) drawIdle(); });
-
-        let running = false, over = false, raf = null;
-        let score = 0, hiScore = parseInt(localStorage.getItem('404_hi') || '0');
-        let frameCount = 0, level = 1;
-        let ship = { x: 0, y: 0, vx: 0 };
-        let targetX = null;
-        let asteroids = [], particles = [], trail = [], gameStars = [];
-
-        function SHIP_H() { return canvas.height * 0.08; }
-        function SHIP_W() { return SHIP_H() * 0.7; }
-
-        function initStars() {
-            gameStars = [];
-            for (let i = 0; i < 40; i++) {
-                gameStars.push({ x: Math.random()*canvas.width, y: Math.random()*canvas.height, s: 0.5+Math.random()*2, v: 0.5+Math.random()*2 });
-            }
-        }
-
-        function resetGame() {
-            score = 0; frameCount = 0; level = 1;
-            ship.x = canvas.width/2; ship.y = canvas.height - SHIP_H()*1.8; ship.vx = 0;
-            targetX = null; asteroids = []; particles = []; trail = [];
-            initStars();
-            hiEl.textContent = 'Best: ' + hiScore;
-            canvas.classList.remove('shake');
-        }
-
-        function drawShip(x, y, w, h) {
-            if (running && frameCount % 2 === 0) trail.push({ x, y: y+h*0.4, r: w*0.2, life: 1 });
-            trail.forEach(t => {
-                ctx.beginPath(); ctx.arc(t.x, t.y, t.r*t.life, 0, Math.PI*2);
-                ctx.fillStyle = `rgba(167,139,250,${t.life*0.4})`; ctx.fill();
-                t.life -= 0.05; t.y += 2+(level*0.5);
-            });
-            trail = trail.filter(t => t.life > 0);
-            ctx.save(); ctx.translate(x, y);
-            const intensity = Math.min(1, Math.abs(ship.vx)/5);
-            const glowSize = h*(0.35+intensity*0.2);
-            const g = ctx.createRadialGradient(0, h*0.4, 0, 0, h*0.4, glowSize);
-            g.addColorStop(0, intensity > 0.2 ? 'rgba(255,200,50,0.9)' : 'rgba(100,150,255,0.6)');
-            g.addColorStop(1, 'rgba(255,80,0,0)');
-            ctx.fillStyle = g; ctx.beginPath(); ctx.ellipse(0, h*0.35, w*0.3, glowSize, 0, 0, Math.PI*2); ctx.fill();
-            const bg = ctx.createLinearGradient(-w/2, -h/2, w/2, h/2);
-            bg.addColorStop(0, '#a78bfa'); bg.addColorStop(1, '#667eea');
-            ctx.fillStyle = bg; ctx.beginPath();
-            ctx.moveTo(0,-h/2); ctx.lineTo(w/2,h/2); ctx.lineTo(0,h*0.3); ctx.lineTo(-w/2,h/2); ctx.closePath(); ctx.fill();
-            ctx.fillStyle = 'rgba(200,230,255,0.85)'; ctx.beginPath(); ctx.ellipse(0,-h*0.1,w*0.18,h*0.2,0,0,Math.PI*2); ctx.fill();
-            ctx.restore();
-        }
-
-        function drawAsteroid(a) {
-            ctx.save(); ctx.translate(a.x, a.y); ctx.rotate(a.rot);
-            ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.beginPath();
-            a.pts.forEach((p,i) => i===0 ? ctx.moveTo(p.x+2,p.y+2) : ctx.lineTo(p.x+2,p.y+2));
-            ctx.closePath(); ctx.fill();
-            ctx.fillStyle = a.color; ctx.strokeStyle = 'rgba(255,255,255,0.15)'; ctx.lineWidth = 1;
-            ctx.beginPath(); a.pts.forEach((p,i) => i===0 ? ctx.moveTo(p.x,p.y) : ctx.lineTo(p.x,p.y));
-            ctx.closePath(); ctx.fill(); ctx.stroke();
-            ctx.fillStyle = 'rgba(0,0,0,0.1)';
-            a.craters.forEach(c => { ctx.beginPath(); ctx.arc(c.x,c.y,c.r,0,Math.PI*2); ctx.fill(); });
-            ctx.restore();
-        }
-
-        function makeAsteroid() {
-            const r = (canvas.width*0.03)+Math.random()*(canvas.width*0.045);
-            const pts = [], n = 8+Math.floor(Math.random()*5);
-            for (let i=0;i<n;i++) { const a=(i/n)*Math.PI*2, d=r*(0.7+Math.random()*0.5); pts.push({x:Math.cos(a)*d,y:Math.sin(a)*d}); }
-            const craters = [];
-            for (let i=0;i<2+Math.floor(Math.random()*3);i++) craters.push({x:(Math.random()-0.5)*r,y:(Math.random()-0.5)*r,r:Math.random()*r*0.3});
-            const speed = (canvas.height*(0.0035+level*0.0005))+Math.random()*(canvas.height*0.004)+(score*0.0005);
-            const colors = ['#8b7355','#a0856c','#6b5a45','#c4a882','#7a6248'];
-            return { x:r+Math.random()*(canvas.width-r*2), y:-r, r, pts, craters, speed, rot:0, rotSpeed:(Math.random()-0.5)*(0.06+level*0.01), color:colors[Math.floor(Math.random()*colors.length)] };
-        }
-
-        function spawnParticles(x, y) {
-            for (let i=0;i<25;i++) {
-                const a=Math.random()*Math.PI*2, sp=1+Math.random()*6;
-                particles.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:1,color:['#FFC72C','#ff6b35','#a78bfa','#fff'][Math.floor(Math.random()*4)],size:2+Math.random()*4});
-            }
-        }
-
-        function updateStars() {
-            gameStars.forEach(s => {
-                s.y += s.v+(level*0.2); if(s.y>canvas.height){s.y=-5;s.x=Math.random()*canvas.width;}
-                ctx.fillStyle='rgba(255,255,255,0.4)'; ctx.beginPath(); ctx.arc(s.x,s.y,s.s,0,Math.PI*2); ctx.fill();
-            });
-        }
-
-        function drawHUD() {
-            ctx.fillStyle='#FFC72C'; ctx.font=`bold ${canvas.width*0.045}px Inter,sans-serif`; ctx.textAlign='left';
-            ctx.fillText('Score: '+score, 15, canvas.width*0.065);
-            ctx.fillStyle='#957DAD'; ctx.textAlign='right';
-            ctx.fillText('Lvl: '+level, canvas.width-15, canvas.width*0.065);
-        }
-
-        function drawIdle() {
-            ctx.clearRect(0,0,canvas.width,canvas.height); initStars(); updateStars();
-            drawShip(canvas.width/2, canvas.height-SHIP_H()*1.8, SHIP_W(), SHIP_H());
-        }
-
-        const keys = { left: false, right: false };
-
-        function loop() {
-            if (!running) return;
-            frameCount++;
-            const oldX = ship.x;
-            if (targetX !== null) {
-                ship.x += (targetX - ship.x) * 0.12;
-            } else {
-                const MAX = canvas.width*0.016, ACCEL = canvas.width*0.0015, FRIC = 0.85;
-                if (keys.left)  ship.vx -= ACCEL;
-                if (keys.right) ship.vx += ACCEL;
-                if (!keys.left && !keys.right) { ship.vx *= FRIC; if(Math.abs(ship.vx)<0.1) ship.vx=0; }
-                ship.vx = Math.max(-MAX, Math.min(MAX, ship.vx));
-                ship.x += ship.vx;
-            }
-            ship.x = Math.max(SHIP_W()/2, Math.min(canvas.width-SHIP_W()/2, ship.x));
-            ship.vx = ship.x - oldX;
-            level = Math.floor(score/200)+1;
-            const spawnRate = Math.max(18, 50-(level*4));
-            if (frameCount % spawnRate === 0) asteroids.push(makeAsteroid());
-            asteroids.forEach(a => { a.y += a.speed; a.rot += a.rotSpeed; });
-            asteroids = asteroids.filter(a => a.y < canvas.height+a.r*2);
-            particles.forEach(p => { p.x+=p.vx; p.y+=p.vy; p.vy+=0.12; p.life-=0.03; });
-            particles = particles.filter(p => p.life > 0);
-            if (frameCount % 6 === 0) score++;
-            scoreEl.textContent = 'Score: '+score;
-            const sw = SHIP_W()*0.3, sh = SHIP_H()*0.3;
-            for (const a of asteroids) {
-                if (Math.abs(a.x-ship.x)<a.r*0.68+sw && Math.abs(a.y-ship.y)<a.r*0.68+sh) {
-                    spawnParticles(ship.x, ship.y); endGame(); return;
-                }
-            }
-            ctx.clearRect(0,0,canvas.width,canvas.height);
-            updateStars(); asteroids.forEach(drawAsteroid);
-            particles.forEach(p => { ctx.globalAlpha=p.life; ctx.fillStyle=p.color; ctx.beginPath(); ctx.arc(p.x,p.y,p.size*p.life,0,Math.PI*2); ctx.fill(); });
-            ctx.globalAlpha=1;
-            drawShip(ship.x, ship.y, SHIP_W(), SHIP_H()); drawHUD();
-            raf = requestAnimationFrame(loop);
-        }
-
-        function startGame() { resetGame(); running=true; over=false; msgEl.innerHTML=''; raf=requestAnimationFrame(loop); }
-
-        function endGame() {
-            running=false; over=true; cancelAnimationFrame(raf);
-            canvas.classList.add('shake'); keys.left=keys.right=false; targetX=null;
-            if (score > hiScore) {
-                hiScore=score; localStorage.setItem('404_hi',hiScore); hiEl.textContent='Best: '+hiScore;
-                msgEl.innerHTML='🏆 New best: <span style="color:#FFC72C;font-weight:600;">'+score+'</span>! Press Space / Tap to retry';
-            } else {
-                msgEl.innerHTML='Score: <span style="color:#FFC72C;font-weight:600;">'+score+'</span> · Press Space / Tap to retry';
-            }
-        }
-
-        function updateTargetX(clientX) { const r=canvas.getBoundingClientRect(); targetX=clientX-r.left; }
-
-        document.addEventListener('keydown', e => {
-            if (!overlay.style.display || overlay.style.display==='none') return;
-            if (e.code==='ArrowLeft')  { keys.left=true; targetX=null; }
-            if (e.code==='ArrowRight') { keys.right=true; targetX=null; }
-            if ((e.code==='Space'||e.code==='Enter') && !running) { e.preventDefault(); startGame(); }
-        });
-        document.addEventListener('keyup', e => { if(e.code==='ArrowLeft') keys.left=false; if(e.code==='ArrowRight') keys.right=false; });
-
-        canvas.addEventListener('touchstart', e => { e.preventDefault(); if(!running){startGame();return;} updateTargetX(e.touches[0].clientX); }, {passive:false});
-        canvas.addEventListener('touchmove',  e => { e.preventDefault(); if(running) updateTargetX(e.touches[0].clientX); }, {passive:false});
-        canvas.addEventListener('mousedown',  e => {
-            if (!running) { startGame(); return; }
-            updateTargetX(e.clientX);
-            const mm = me => { if(running) updateTargetX(me.clientX); };
-            const mu = () => { window.removeEventListener('mousemove',mm); window.removeEventListener('mouseup',mu); };
-            window.addEventListener('mousemove',mm); window.addEventListener('mouseup',mu);
-        });
-
-        document.getElementById('open-game').addEventListener('click', () => {
-            overlay.style.display='flex'; hiEl.textContent='Best: '+hiScore;
-            setCanvasSize(); resetGame(); drawIdle();
-            msgEl.innerHTML='<span style="color:#FFC72C;font-weight:600;">Press Space / Tap</span> to start';
-        });
-        document.getElementById('close-game').addEventListener('click', () => {
-            overlay.style.display='none'; running=false; cancelAnimationFrame(raf); keys.left=keys.right=false;
-        });
-        document.addEventListener('keydown', e => {
-            if (e.code==='Escape' && overlay.style.display==='flex') {
-                overlay.style.display='none'; running=false; cancelAnimationFrame(raf);
-            }
-        });
-    })();
-    </script>
 </body>
 
 </html>

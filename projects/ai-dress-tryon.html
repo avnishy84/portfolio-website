@@ -1,65 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="google-site-verification" content="g9Wm09oArip0L0kcpdxdlOXMjnWOHNII-H-66Lp4HK4" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Dress Try-On: Virtual Fitting Room — Avnish Yadav</title>
-    <meta name="description" content="AI Dress Try-On App: a virtual fitting room built by Avnish Yadav powered by Google Gemini Nano and Banana AI for realistic outfit try-on results." />
-    <meta name="author" content="Avnish Yadav" />
-    <meta name="robots" content="index, follow" />
+    <title>AI Dress Try-On — Avnish Yadav</title>
+    <meta name="description"
+        content="AI Dress Try-On is a virtual fitting room prototype pairing Google Gemini Nano on-device understanding with Banana AI image generation." />
     <link rel="canonical" href="https://avnish-portfolio-c14e6.web.app/projects/ai-dress-tryon.html" />
-    <link rel="icon" href="../images/favicon.ico" />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="AI Dress Try-On: Virtual Fitting Room — Avnish Yadav" />
-    <meta property="og:description" content="AI Dress Try-On App: a virtual fitting room built by Avnish Yadav powered by Google Gemini Nano and Banana AI for realistic outfit try-on results." />
+    <meta property="og:title" content="AI Dress Try-On — Avnish Yadav" />
+    <meta property="og:description"
+        content="Virtual fitting prototype powered by Google Gemini Nano and Banana AI with outfit previews and styling recommendations." />
     <meta property="og:url" content="https://avnish-portfolio-c14e6.web.app/projects/ai-dress-tryon.html" />
-    <meta property="og:image" content="https://avnish-portfolio-c14e6.web.app/images/avnish-transparent.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="AI Dress Try-On: Virtual Fitting Room — Avnish Yadav" />
-    <meta name="twitter:description" content="AI Dress Try-On App: a virtual fitting room built by Avnish Yadav powered by Google Gemini Nano and Banana AI for realistic outfit try-on results." />
-    <meta name="twitter:image" content="https://avnish-portfolio-c14e6.web.app/images/avnish-transparent.png" />
+    <meta property="og:image" content="https://avnish-portfolio-c14e6.web.app/images/og-image.png" />
+    <script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.remove('dark'); } catch (_) { }</script>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script defer src="../js/app.js"></script>
 </head>
-<body class="dark">
-    <div class="starfield"></div>
 
-    <nav>
+<body class="dark">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="starfield" aria-hidden="true"></div>
+
+    <nav aria-label="Primary navigation">
         <div class="container nav-inner">
-            <a href="../index.html" class="brand">AY</a>
-            <ul>
+            <a href="../index.html" class="brand" aria-label="Avnish Yadav homepage">AY</a>
+            <ul id="primary-nav">
                 <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#case-study">Case Study</a></li>
                 <li><a href="../index.html#skills">Skills</a></li>
                 <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
                 <li><a href="../index.html#contact">Contact</a></li>
             </ul>
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode"
+                    aria-pressed="true" title="Switch to light mode">☀️</button>
+                <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="primary-nav">☰</button>
+            </div>
         </div>
     </nav>
 
     <header class="project-detail-hero">
         <div class="container">
-            <span class="emoji">💃</span>
-            <h1>AI Dress Try-On App — Avnish Yadav</h1>
-            <p>A virtual fitting room powered by Google Gemini Nano and Banana AI — upload your photo and any dress to see a realistic try-on result instantly.</p>
-            <div class="hero-links">
-                <a href="#" target="_blank" class="btn-primary">Demo</a>
-                <a href="#" target="_blank" class="btn-outline">GitHub</a>
-            </div>
+            <span class="emoji" aria-hidden="true">💃</span>
+            <h1>AI Dress Try-On App</h1>
+            <p>A virtual fitting room powered by Google Gemini Nano and Banana AI — upload your photo and any dress to
+                see a realistic try-on result instantly.</p>
+            <!-- TODO: Add AI Dress Try-On Live Demo URL and GitHub repository URL -->
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <div class="detail-section">
             <div class="container">
                 <a href="../index.html#projects" class="back-link">← Back to Projects</a>
                 <h2>Overview</h2>
-                <p>The AI Dress Try-On App is a virtual fitting application that removes the guesswork from online clothes shopping. Users upload a photo of themselves and an image of any dress, and the system generates a realistic composite showing how the outfit would look on them — complete with smart styling suggestions and personalized recommendations.</p>
+                <p>The AI Dress Try-On App is a virtual fitting application that removes the guesswork from online
+                    clothes shopping. Users upload a photo of themselves and an image of any dress, and the system
+                    generates a realistic composite showing how the outfit would look on them — complete with smart
+                    styling suggestions and personalized recommendations.</p>
                 <div class="highlight-box">
-                    <p>"Online shopping's biggest problem is fit uncertainty. This app brings the fitting room to your browser using the latest generative AI models."</p>
+                    <p>"Online shopping's biggest problem is fit uncertainty. This app brings the fitting room to your
+                        browser using the latest generative AI models."</p>
                 </div>
             </div>
         </div>
@@ -89,7 +101,9 @@
                     <span class="tech-tag">Image Processing</span>
                     <span class="tech-tag">REST APIs</span>
                 </div>
-                <p style="margin-top: 1.25rem;">The app combines on-device AI (Gemini Nano) for fast, private inference with Banana AI's cloud infrastructure for high-quality image generation at scale. This hybrid approach balances speed, quality, and cost.</p>
+                <p style="margin-top: 1.25rem;">The app combines on-device AI (Gemini Nano) for fast, private inference
+                    with Banana AI's cloud infrastructure for high-quality image generation at scale. This hybrid
+                    approach balances speed, quality, and cost.</p>
             </div>
         </div>
 
@@ -99,19 +113,25 @@
                 <div class="two-col">
                     <div>
                         <h3 style="color: var(--color-text); margin-bottom: 0.75rem;">Input Processing</h3>
-                        <p>The user uploads two images: a photo of themselves and an image of the desired dress. The app preprocesses both images — normalizing dimensions, extracting body pose data, and identifying garment structure.</p>
+                        <p>The user uploads two images: a photo of themselves and an image of the desired dress. The app
+                            preprocesses both images — normalizing dimensions, extracting body pose data, and
+                            identifying garment structure.</p>
                     </div>
                     <div>
                         <h3 style="color: var(--color-text); margin-bottom: 0.75rem;">AI Generation</h3>
-                        <p>Gemini Nano handles the understanding layer — analyzing body shape, lighting, and garment fit. Banana AI's diffusion model generates the final composite image with realistic fabric draping and lighting.</p>
+                        <p>Gemini Nano handles the understanding layer — analyzing body shape, lighting, and garment
+                            fit. Banana AI's diffusion model generates the final composite image with realistic fabric
+                            draping and lighting.</p>
                     </div>
                     <div>
                         <h3 style="color: var(--color-text); margin-bottom: 0.75rem;">Styling Suggestions</h3>
-                        <p>Based on the outfit analysis, the system generates complementary styling recommendations — accessories, shoes, and color pairings that work with the selected dress.</p>
+                        <p>Based on the outfit analysis, the system generates complementary styling recommendations —
+                            accessories, shoes, and color pairings that work with the selected dress.</p>
                     </div>
                     <div>
                         <h3 style="color: var(--color-text); margin-bottom: 0.75rem;">Personalization</h3>
-                        <p>The recommendation engine learns from user preferences and browsing patterns to surface more relevant suggestions over time.</p>
+                        <p>The recommendation engine learns from user preferences and browsing patterns to surface more
+                            relevant suggestions over time.</p>
                     </div>
                 </div>
             </div>
@@ -127,7 +147,8 @@
                     <li>Designing UX for AI-powered features where output quality varies</li>
                     <li>Balancing latency vs. quality in generative AI applications</li>
                 </ul>
-                <p style="margin-top: 1rem; color: var(--color-text-muted); font-style: italic;">More details coming soon — this project is actively being developed.</p>
+                <p style="margin-top: 1rem; color: var(--color-text-muted); font-style: italic;">More details coming
+                    soon — this project is actively being developed.</p>
             </div>
         </div>
     </main>
@@ -135,47 +156,18 @@
     <footer>
         <div class="container">
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/avnishy84/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/avnishy84" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.instagram.com/avnish__yadav/" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="mailto:avnishy84@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
-                <a href="https://wa.me/917007355540" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                <a href="tel:+917007355540" target="_blank" aria-label="Call +91-7007355540"><i class="fas fa-phone"></i></a>
+                <a href="https://www.linkedin.com/in/avnishy84/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/avnishy84" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/avnish__yadav/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Avnish Yadav on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="../index.html#contact" class="email-link" data-user="avnishy84" data-domain="gmail.com"
+                    aria-label="Email Avnish Yadav"><i class="fas fa-envelope" aria-hidden="true"></i></a>
             </div>
-            <p>&copy; 2025 Avnish Yadav. All rights reserved.</p>
+            <p>&copy; <span class="current-year">2026</span> Avnish Yadav. All rights reserved.</p>
         </div>
     </footer>
-
-    <script>
-        try {
-            const t = localStorage.getItem('theme');
-            if (t === 'light') document.body.classList.remove('dark');
-        } catch(_) {}
-
-        const starfield = document.querySelector('.starfield');
-        for (let i = 0; i < 150; i++) {
-            const s = document.createElement('div');
-            s.classList.add('star');
-            s.style.top = `${Math.random() * window.innerHeight}px`;
-            s.style.left = `${Math.random() * window.innerWidth}px`;
-            s.style.width = `${Math.random() * 2 + 1}px`;
-            s.style.height = s.style.width;
-            starfield.appendChild(s);
-        }
-
-        document.addEventListener('mousemove', function(e) {
-            const star = document.createElement('div');
-            star.classList.add('falling-star');
-            const size = Math.random() * 3 + 3;
-            star.style.width = `${size}px`;
-            star.style.height = `${size}px`;
-            star.style.left = `${e.clientX}px`;
-            star.style.top = `${e.clientY}px`;
-            star.style.setProperty('--offsetX', `${Math.random() * 200 - 100}px`);
-            star.style.setProperty('--offsetY', `${Math.random() * 200 + 100}px`);
-            document.body.appendChild(star);
-            star.addEventListener('animationend', () => star.remove());
-        });
-    </script>
 </body>
+
 </html>

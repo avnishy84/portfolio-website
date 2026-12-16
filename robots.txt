@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avnish-portfolio-c14e6.web.app/sitemap.xml
